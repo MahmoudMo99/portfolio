@@ -1,8 +1,8 @@
 # Mahmoud Mohamed | Developer Portfolio
 
-A modern, bilingual personal portfolio built with **Angular and TypeScript**, presenting my work as a **Software Engineer & Angular Frontend Developer**.
+A bilingual personal portfolio built with **Angular and TypeScript**, presenting my work as a **Software Engineer & Angular Frontend Developer**.
 
-The portfolio is designed as a responsive, RTL-ready, theme-aware Angular application with a strong focus on frontend architecture, usability, accessibility, maintainability, and clear presentation of real project experience.
+The portfolio focuses on selected projects, professional experience, technical capabilities, education, and verified client feedback through a clean, responsive, and RTL-ready interface.
 
 <p align="center">
   <a href="https://mahmoud-mohamed-portfolio.vercel.app/">
@@ -22,143 +22,100 @@ The portfolio is designed as a responsive, RTL-ready, theme-aware Angular applic
 
 ## Overview
 
-This portfolio brings together my professional experience, technical skills, freelance work, training experience, education, selected projects, and verified client feedback in one focused Angular application.
+The current portfolio follows a clean editorial direction focused on the work itself rather than excessive visual decoration.
 
-It reflects the type of frontend work I focus on: structured Angular applications, dashboards and business systems, API-driven interfaces, and Arabic-first RTL experiences.
+It reflects the type of frontend engineering I focus on: **Angular applications, dashboards, API-driven products, Arabic RTL experiences, responsive interfaces, and maintainable application architecture**.
 
-The website includes:
+### Key Features
 
-- English and Arabic localization with full RTL support
-- Light and dark themes with persisted user preferences
-- Responsive layouts across desktop, tablet, and mobile
-- Professional experience and education sections
-- Selected Angular and full-stack projects
-- Verified freelance client reviews
-- Technical stack and engineering focus areas
-- Direct links to project demos and repositories
+- English and Arabic localization
+- Full RTL support
+- Light and dark themes
+- Persisted theme and language preferences
+- Responsive desktop, tablet, and mobile layouts
+- Selected real-world projects
+- Professional and freelance experience
+- Verified client reviews
 - Downloadable CV
 - Accessible navigation and reduced-motion support
-- SEO, Open Graph, Twitter Card, and structured metadata
+- SEO and social sharing metadata
+- Performance-conscious image and scroll handling
 
 ---
 
-## Featured Projects
+## Selected Projects
 
-| Project                                  | Description                                                                                                                               | Links                                                                                                              |
-| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| **Qurb \| قُرب**                         | Arabic-first Islamic PWA with Madinah Mushaf Quran reading, offline support, prayer times, azkar, hadith, Wird tracking, and favorites.   | [Live](https://qurb-islamic.vercel.app/home) · [GitHub](https://github.com/MahmoudMo99/qurb)                       |
-| **RetailOps Admin Dashboard**            | Angular operations dashboard with authentication, permission-based RBAC, analytics, localization, and responsive RTL support.             | [Live](https://retail-ops-sigma.vercel.app/) · [GitHub](https://github.com/MahmoudMo99/retail-ops)                 |
-| **Touché de Gateau**                     | Responsive Arabic RTL e-commerce frontend with product discovery, filtering, cart, checkout, and Signals-driven state.                    | [Live](https://touche-de-gateau-demo.vercel.app/) · [GitHub](https://github.com/MahmoudMo99/touche-de-gateau-demo) |
-| **Nova AI Learning Assistant**           | Full-stack AI learning assistant with Gemini streaming, multi-turn conversations, Markdown rendering, and local chat history.             | [GitHub](https://github.com/MahmoudMo99/nova-ai)                                                                   |
-| **Personal Portfolio**                   | Bilingual Angular portfolio presenting projects, experience, technical skills, education, and verified client feedback.                   | [Live](https://mahmoud-mohamed-portfolio.vercel.app/) · [GitHub](https://github.com/MahmoudMo99/portfolio)         |
-| **University Campus Housing Management** | Full-stack university housing system covering student workflows, room selection, availability, violations, reporting, and administration. | [Live Demo](http://193.227.49.104/madina/login)                                                                    |
+| Project                                  | Description                                                                                                                                           | Links                                                                                                              |
+| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| **Air2App**                              | Gesture-powered creative studio using real-time hand tracking, pinch-based drawing, shape recognition, object manipulation, and physics interactions. | [GitHub](https://github.com/MahmoudMo99/air2app)                                                                   |
+| **Qurb \| قُرب**                         | Arabic-first Islamic PWA with Quran reading, prayer times, azkar, hadith, Wird tracking, favorites, and offline support.                              | [Live](https://qurb-islamic.vercel.app/home) · [GitHub](https://github.com/MahmoudMo99/qurb)                       |
+| **RetailOps Admin Dashboard**            | Angular operations dashboard with authentication, permission-based RBAC, analytics, localization, and responsive RTL support.                         | [Live](https://retail-ops-sigma.vercel.app/) · [GitHub](https://github.com/MahmoudMo99/retail-ops)                 |
+| **Touché de Gateau**                     | Responsive Arabic RTL e-commerce frontend with product discovery, filtering, cart, checkout, and Signals-based state.                                 | [Live](https://touche-de-gateau-demo.vercel.app/) · [GitHub](https://github.com/MahmoudMo99/touche-de-gateau-demo) |
+| **Nova AI Learning Assistant**           | Full-stack AI learning assistant with Gemini integration, streaming responses, multi-turn conversations, and Markdown rendering.                      | [GitHub](https://github.com/MahmoudMo99/nova-ai)                                                                   |
+| **University Campus Housing Management** | Full-stack university housing system covering student workflows, room selection, availability, violations, reporting, and administration.             | [Live Demo](http://193.227.49.104/madina/login)                                                                    |
 
 ---
 
 ## Tech Stack
 
-| Category             | Technologies                                  |
-| -------------------- | --------------------------------------------- |
-| Framework            | Angular 19                                    |
-| Language             | TypeScript                                    |
-| Styling              | SCSS, CSS3, HTML5                             |
-| Reactive Programming | RxJS                                          |
-| Localization         | ngx-translate                                 |
-| UI Architecture      | Angular Standalone Components                 |
-| Icons                | Bootstrap Icons                               |
-| Responsive Design    | Custom responsive layouts and RTL support     |
-| Themes               | Light / Dark theme with persisted preferences |
-| API Integration      | REST APIs                                     |
-| Deployment           | Vercel                                        |
-| Version Control      | Git, GitHub                                   |
+| Category                 | Technologies                                                                        |
+| ------------------------ | ----------------------------------------------------------------------------------- |
+| **Frontend**             | Angular 19, TypeScript, JavaScript, HTML5, CSS3, SCSS                               |
+| **Angular**              | Standalone Components, Signals, RxJS, Reactive Forms, Routing, Guards, Interceptors |
+| **Application Features** | PWA, Service Workers, Localization, RTL                                             |
+| **UI & Interaction**     | HTML5 Canvas, MediaPipe, PrimeNG, Chart.js, Bootstrap Icons                         |
+| **Backend**              | Node.js, Express.js, REST APIs                                                      |
+| **Databases**            | MongoDB, Microsoft SQL Server                                                       |
+| **Tools**                | Git, GitHub, Postman, Figma                                                         |
+| **Deployment**           | Vercel                                                                              |
 
 ---
 
-## Application Structure
+## Architecture & UX
 
-The portfolio follows a component-based Angular architecture with dedicated sections for:
+The application uses **Angular standalone components** with `OnPush` change detection and Signals for local reactive state.
 
-- Header and navigation
-- Hero and professional introduction
-- About and education
-- Work experience
-- Selected projects
-- Technical skills
-- Frontend solution areas
-- Client testimonials
-- Contact CTA
-- Footer
-- Independent scroll-to-top utility
+Language and theme management are separated into dedicated services, while the UI uses a shared CSS variable-based design system for colors, typography, spacing, surfaces, borders, and responsive layouts.
 
-Shared functionality such as language switching and theme management is separated into dedicated services to keep UI components focused and maintainable.
+The portfolio also includes:
+
+- Dedicated Arabic typography and RTL behavior
+- Semantic navigation and ARIA labels
+- Keyboard focus states
+- Reduced-motion support
+- Lazy loading for below-the-fold images
+- High-priority loading for the Hero image
+- Lightweight CSS-driven interactions
+- `requestAnimationFrame`-throttled scroll handling
 
 ---
 
-## Localization & RTL
+## Project Structure
 
-The portfolio supports both **English and Arabic** using `ngx-translate`.
+The main page flow is:
 
-Translation content is maintained through:
+```text
+Header
+Hero
+Selected Work
+Experience
+About
+Skills & Capabilities
+Client Testimonials
+Contact
+Footer
+```
+
+Localization files are maintained in:
 
 ```text
 public/i18n/en.json
 public/i18n/ar.json
 ```
 
-The application updates the document language and direction dynamically and provides dedicated RTL behavior and Arabic typography rather than treating Arabic as a visual afterthought.
-
----
-
-## Theme System
-
-The interface includes both light and dark themes using a shared CSS variable-based design system.
-
-Theme preferences are persisted locally and initialized before Angular renders the application to reduce visual flashing during page load.
-
-The design system includes reusable tokens for:
-
-```text
-Colors
-Surfaces
-Typography
-Borders
-Shadows
-Spacing
-Container width
-Responsive section rhythm
-```
-
----
-
-## Accessibility & UX
-
-The portfolio includes several accessibility and usability considerations, including keyboard focus states, semantic navigation, ARIA labels, responsive interaction patterns, reduced-motion support, readable contrast, and mobile-friendly controls.
-
-Motion is intentionally kept subtle and used primarily for navigation feedback, section entry, and small interaction states.
-
----
-
-## SEO & Social Sharing
-
-The application includes:
-
-- Descriptive page metadata
-- Canonical URL
-- Open Graph metadata
-- Twitter Card metadata
-- Social preview image
-- Theme color metadata
-- Favicon and Apple Touch icon
-- `Person` structured data using Schema.org
-- Search engine indexing directives
-
 ---
 
 ## Getting Started
-
-### Prerequisites
-
-Install **Node.js** and **npm**.
 
 ### Clone the Repository
 
@@ -191,7 +148,7 @@ http://localhost:4200
 npm run build
 ```
 
-The optimized production build is generated inside:
+The optimized build is generated inside:
 
 ```text
 dist/mahmoud-portfolio
@@ -206,7 +163,7 @@ The portfolio is deployed on **Vercel**.
 **Live Website:**  
 https://mahmoud-mohamed-portfolio.vercel.app/
 
-Production updates can be deployed automatically through Vercel's Git integration after changes are pushed to the connected branch.
+Production updates are deployed through the connected Git repository.
 
 ---
 
@@ -215,7 +172,7 @@ Production updates can be deployed automatically through Vercel's Git integratio
 **Mahmoud Mohamed**  
 Software Engineer & Angular Frontend Developer
 
-Focused on Angular product engineering, responsive and RTL interfaces, API-driven applications, dashboards, and maintainable frontend architecture.
+Focused on Angular product engineering, responsive and RTL interfaces, dashboards, API-driven applications, and maintainable frontend architecture.
 
 **Portfolio:** https://mahmoud-mohamed-portfolio.vercel.app/  
 **GitHub:** https://github.com/MahmoudMo99  
@@ -223,4 +180,4 @@ Focused on Angular product engineering, responsive and RTL interfaces, API-drive
 
 ---
 
-Built with **Angular, TypeScript, RxJS, SCSS, and ngx-translate** with a focus on clean frontend engineering.
+Built with **Angular, TypeScript, RxJS, SCSS, and ngx-translate**.
