@@ -1,7 +1,7 @@
 <section id="skills" class="skills-section" aria-labelledby="skills-title">
   <div class="site-container">
     <div class="skills-layout">
-      <div class="skills-intro">
+      <header class="skills-intro">
         <div class="skills-intro-inner">
           <span class="skills-eyebrow">
             {{ "skills.eyebrow" | translate }}
@@ -15,59 +15,73 @@
             </span>
           </h2>
 
-          <p>
+          <p class="skills-description">
             {{ "skills.description" | translate }}
           </p>
 
           <div class="skills-focus">
-            <span class="focus-line"></span>
+            <span>
+              {{ "skills.focus.label" | translate }}
+            </span>
 
-            <div>
-              <span class="focus-label">
-                {{ "skills.focus.label" | translate }}
-              </span>
+            <strong>
+              {{ "skills.focus.value" | translate }}
+            </strong>
+          </div>
 
-              <strong>
-                {{ "skills.focus.value" | translate }}
-              </strong>
+          <div class="capabilities">
+            <span class="capabilities-label">
+              {{ "skills.capabilities.label" | translate }}
+            </span>
+
+            <div class="capabilities-list">
+              @for (
+                capability of capabilities;
+                track capability.titleKey;
+                let index = $index
+              ) {
+                <div class="capability-item">
+                  <span class="capability-number" aria-hidden="true">
+                    0{{ index + 1 }}
+                  </span>
+
+                  <span>
+                    {{ capability.titleKey | translate }}
+                  </span>
+                </div>
+              }
             </div>
           </div>
         </div>
-      </div>
+      </header>
 
-      <div class="skills-board">
+      <div class="skills-list">
         @for (
           category of skillCategories;
           track category.titleKey;
           let index = $index
         ) {
           <article class="skill-row" [class.primary-row]="category.primary">
-            <div class="skill-index">0{{ index + 1 }}</div>
+            <span class="skill-index" aria-hidden="true">
+              0{{ index + 1 }}
+            </span>
 
             <div class="skill-category">
-              <div class="category-heading">
-                <span class="category-icon" aria-hidden="true">
-                  <i [class]="'bi ' + category.icon"></i>
-                </span>
+              <div class="category-title-row">
+                <h3>
+                  {{ category.titleKey | translate }}
+                </h3>
 
-                <div>
-                  <div class="category-title-row">
-                    <h3>
-                      {{ category.titleKey | translate }}
-                    </h3>
-
-                    @if (category.primary) {
-                      <span class="primary-badge">
-                        {{ "skills.primary" | translate }}
-                      </span>
-                    }
-                  </div>
-
-                  <p>
-                    {{ category.descriptionKey | translate }}
-                  </p>
-                </div>
+                @if (category.primary) {
+                  <span class="primary-label">
+                    {{ "skills.primary" | translate }}
+                  </span>
+                }
               </div>
+
+              <p>
+                {{ category.descriptionKey | translate }}
+              </p>
             </div>
 
             <div
@@ -75,7 +89,7 @@
               [attr.aria-label]="category.titleKey | translate"
             >
               @for (skill of category.items; track skill) {
-                <span>
+                <span class="skill-item">
                   {{ skill }}
                 </span>
               }

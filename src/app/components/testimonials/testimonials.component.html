@@ -5,41 +5,35 @@
 >
   <div class="site-container">
     <div class="testimonials-layout">
-      <div class="testimonials-intro">
-        <span class="testimonials-eyebrow">
-          {{ "testimonials.eyebrow" | translate }}
-        </span>
-
-        <h2 id="testimonials-title">
-          {{ "testimonials.title.before" | translate }}
-
-          <span>
-            {{ "testimonials.title.highlight" | translate }}
-          </span>
-        </h2>
-
-        <p class="testimonials-description">
-          {{ "testimonials.description" | translate }}
-        </p>
-
-        <div class="verification-note">
-          <span class="verification-icon" aria-hidden="true">
-            <i class="bi bi-patch-check-fill"></i>
+      <header class="testimonials-intro">
+        <div class="testimonials-intro-inner">
+          <span class="testimonials-eyebrow">
+            {{ "testimonials.eyebrow" | translate }}
           </span>
 
-          <div>
-            <strong>
-              {{ "testimonials.verification.title" | translate }}
-            </strong>
+          <h2 id="testimonials-title">
+            {{ "testimonials.title.before" | translate }}
 
             <span>
-              {{ "testimonials.verification.description" | translate }}
+              {{ "testimonials.title.highlight" | translate }}
+            </span>
+          </h2>
+
+          <p class="testimonials-description">
+            {{ "testimonials.description" | translate }}
+          </p>
+
+          <div class="verification-note">
+            <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+
+            <span>
+              {{ "testimonials.verification" | translate }}
             </span>
           </div>
         </div>
-      </div>
+      </header>
 
-      <div class="reviews-board">
+      <div class="reviews-list">
         @for (
           testimonial of testimonials;
           track testimonial.reviewLink;
@@ -84,7 +78,7 @@
             </div>
 
             <div class="review-footer">
-              <div class="client-info">
+              <div class="review-source">
                 <strong>
                   {{ testimonial.clientKey | translate }}
                 </strong>

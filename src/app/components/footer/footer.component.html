@@ -1,25 +1,23 @@
 <footer id="footer" class="main-footer">
   <div class="site-container">
     <div class="footer-main">
-      <div class="footer-brand">
-        <a
-          href="#home"
-          class="brand-link"
-          [attr.aria-label]="'footer.brand.homeLabel' | translate"
-        >
-          <span class="brand-mark" aria-hidden="true"> MM </span>
+      <a
+        href="#home"
+        class="brand-link"
+        [attr.aria-label]="'footer.brand.homeLabel' | translate"
+      >
+        <span class="brand-mark" aria-hidden="true"> MM </span>
 
-          <span class="brand-copy">
-            <strong>
-              {{ "footer.brand.name" | translate }}
-            </strong>
+        <span class="brand-copy">
+          <strong>
+            {{ "footer.brand.name" | translate }}
+          </strong>
 
-            <small>
-              {{ "footer.brand.role" | translate }}
-            </small>
-          </span>
-        </a>
-      </div>
+          <small>
+            {{ "footer.brand.role" | translate }}
+          </small>
+        </span>
+      </a>
 
       <nav
         class="footer-nav"
@@ -54,18 +52,6 @@
       <p>
         © {{ currentYear }} {{ "footer.brand.name" | translate }}.
         {{ "footer.copyright" | translate }}
-      </p>
-
-      <p class="built-with">
-        <span>
-          {{ "footer.builtWith" | translate }}
-        </span>
-
-        <strong>Angular</strong>
-
-        <span class="built-dot" aria-hidden="true"></span>
-
-        <strong>TypeScript</strong>
       </p>
     </div>
   </div>

@@ -1,6 +1,6 @@
 <section id="contact" class="contact-section" aria-labelledby="contact-title">
   <div class="site-container">
-    <div class="contact-panel">
+    <div class="contact-layout">
       <div class="contact-copy">
         <div class="availability">
           <span class="availability-dot" aria-hidden="true"></span>
@@ -12,7 +12,7 @@
 
         <h2 id="contact-title">
           {{ "contact.title.before" | translate }}
-          <br />
+
           <span>
             {{ "contact.title.highlight" | translate }}
           </span>
@@ -30,7 +30,7 @@
           [attr.aria-label]="'contact.links.email.ariaLabel' | translate"
         >
           <span class="action-icon" aria-hidden="true">
-            <i class="bi bi-envelope-fill"></i>
+            <i class="bi bi-envelope"></i>
           </span>
 
           <span class="action-content">
@@ -41,9 +41,7 @@
             <strong> mahmoud.mmi.dev&#64;gmail.com </strong>
           </span>
 
-          <span class="action-arrow" aria-hidden="true">
-            <i class="bi bi-arrow-up-right"></i>
-          </span>
+          <i class="bi bi-arrow-up-right action-arrow" aria-hidden="true"></i>
         </a>
 
         <div class="secondary-actions">

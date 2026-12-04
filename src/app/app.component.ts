@@ -2,7 +2,6 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 
 import { AboutComponent } from './components/about/about.component';
 import { ContactCtaComponent } from './components/contact-cta/contact-cta.component';
-import { FeaturesComponent } from './components/features/features.component';
 import { FooterComponent } from './components/footer/footer.component';
 import { HeaderComponent } from './components/header/header.component';
 import { HeroComponent } from './components/hero/hero.component';
@@ -17,11 +16,10 @@ import { ScrollToTopComponent } from './shared/scroll-to-top/scroll-to-top.compo
   imports: [
     HeaderComponent,
     HeroComponent,
-    AboutComponent,
-    WorkExperiencesComponent,
     PortfolioComponent,
+    WorkExperiencesComponent,
+    AboutComponent,
     SkillsComponent,
-    FeaturesComponent,
     TestimonialsComponent,
     ContactCtaComponent,
     FooterComponent,

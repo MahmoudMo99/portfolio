@@ -1,10 +1,8 @@
 <section id="home" class="hero-section" aria-labelledby="hero-title">
-  <div class="hero-glow" aria-hidden="true"></div>
-
   <div class="site-container">
     <div class="hero-layout">
       <div class="hero-content">
-        <div class="hero-availability hero-reveal">
+        <div class="hero-availability">
           <span class="availability-dot" aria-hidden="true"></span>
 
           <span>
@@ -12,15 +10,17 @@
           </span>
         </div>
 
-        <h1 id="hero-title" class="hero-title hero-reveal reveal-1">
-          {{ "hero.title.before" | translate }}
+        <h1 id="hero-title" class="hero-title">
+          <span class="hero-title-main">
+            {{ "hero.title.before" | translate }}
+          </span>
 
-          <span>
+          <span class="hero-title-accent">
             {{ "hero.title.highlight" | translate }}
           </span>
         </h1>
 
-        <p class="hero-description hero-reveal reveal-2">
+        <p class="hero-description">
           {{ "hero.description.beforeName" | translate }}
 
           <strong>
@@ -30,13 +30,13 @@
           {{ "hero.description.afterName" | translate }}
         </p>
 
-        <div class="hero-actions hero-reveal reveal-3">
+        <div class="hero-actions">
           <a href="#portfolio" class="hero-button hero-button-primary">
             <span>
               {{ "hero.actions.projects" | translate }}
             </span>
 
-            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            <i class="bi bi-arrow-down" aria-hidden="true"></i>
           </a>
 
           <a href="#contact" class="hero-button hero-button-secondary">
@@ -44,11 +44,11 @@
               {{ "hero.actions.contact" | translate }}
             </span>
 
-            <i class="bi bi-chat-dots" aria-hidden="true"></i>
+            <i class="bi bi-envelope" aria-hidden="true"></i>
           </a>
         </div>
 
-        <div class="hero-stack hero-reveal reveal-3">
+        <div class="hero-stack">
           <span class="stack-label">
             {{ "hero.stack.label" | translate }}
           </span>
@@ -63,65 +63,41 @@
         </div>
       </div>
 
-      <div class="hero-visual hero-reveal reveal-2">
-        <article class="profile-card">
-          <div class="profile-top">
-            <div class="profile-heading">
-              <span class="profile-eyebrow">
-                {{ "hero.card.eyebrow" | translate }}
-              </span>
+      <figure class="hero-visual">
+        <div class="portrait-frame">
+          <img
+            src="/images/mahmoud.jpg"
+            [attr.alt]="'hero.card.imageAlt' | translate"
+            class="portrait-image"
+            width="620"
+            height="620"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </div>
 
-              <strong>
-                {{ "hero.card.name" | translate }}
-              </strong>
-            </div>
+        <figcaption class="portrait-caption">
+          <div class="portrait-detail">
+            <span>
+              {{ "hero.card.roleLabel" | translate }}
+            </span>
 
-            <div class="profile-status">
-              <span class="status-dot"></span>
-
-              <span>
-                {{ "hero.card.status" | translate }}
-              </span>
-            </div>
+            <strong>
+              {{ "hero.card.role" | translate }}
+            </strong>
           </div>
 
-          <div class="profile-media">
-            <img
-              src="/images/mahmoud.jpg"
-              [attr.alt]="'hero.card.imageAlt' | translate"
-              class="profile-image"
-              width="620"
-              height="620"
-            />
+          <div class="portrait-detail portrait-detail-current">
+            <span>
+              {{ "hero.card.currentLabel" | translate }}
+            </span>
 
-            <div class="profile-gradient" aria-hidden="true"></div>
-
-            <div class="profile-role">
-              <span>
-                {{ "hero.card.roleLabel" | translate }}
-              </span>
-
-              <strong>
-                {{ "hero.card.role" | translate }}
-              </strong>
-            </div>
+            <strong>
+              {{ "hero.card.currentValue" | translate }}
+            </strong>
           </div>
-
-          <div class="profile-bottom">
-            <div class="profile-current">
-              <span>
-                {{ "hero.card.currentLabel" | translate }}
-              </span>
-
-              <strong>
-                {{ "hero.card.currentValue" | translate }}
-              </strong>
-            </div>
-
-            <div class="profile-mark" aria-hidden="true">MM</div>
-          </div>
-        </article>
-      </div>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>

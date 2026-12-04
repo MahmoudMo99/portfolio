@@ -13,9 +13,9 @@ import { ThemeService } from '../../core/services/theme.service';
 
 type SectionId =
   | 'home'
-  | 'about'
-  | 'experience'
   | 'portfolio'
+  | 'experience'
+  | 'about'
   | 'skills'
   | 'testimonials'
   | 'contact';
@@ -46,16 +46,16 @@ export class HeaderComponent implements OnInit {
       translationKey: 'header.navigation.home',
     },
     {
-      id: 'about',
-      translationKey: 'header.navigation.about',
+      id: 'portfolio',
+      translationKey: 'header.navigation.projects',
     },
     {
       id: 'experience',
       translationKey: 'header.navigation.experience',
     },
     {
-      id: 'portfolio',
-      translationKey: 'header.navigation.projects',
+      id: 'about',
+      translationKey: 'header.navigation.about',
     },
     {
       id: 'skills',
@@ -93,7 +93,7 @@ export class HeaderComponent implements OnInit {
 
   @HostListener('window:resize')
   onWindowResize(): void {
-    if (window.innerWidth >= 1180) {
+    if (window.innerWidth >= 1120) {
       this.closeMenu();
     }
 
@@ -128,7 +128,7 @@ export class HeaderComponent implements OnInit {
   }
 
   private updateScrollState(): void {
-    this.isScrolled.set(window.scrollY > 12);
+    this.isScrolled.set(window.scrollY > 10);
     this.updateActiveSection();
   }
 
@@ -145,7 +145,8 @@ export class HeaderComponent implements OnInit {
           id: SectionId;
           element: HTMLElement;
         } => section.element !== null,
-      );
+      )
+      .sort((a, b) => a.element.offsetTop - b.element.offsetTop);
 
     if (!sections.length) {
       return;
@@ -160,7 +161,7 @@ export class HeaderComponent implements OnInit {
       return;
     }
 
-    const activationPoint = window.scrollY + 120;
+    const activationPoint = window.scrollY + 110;
     let currentSection = sections[0].id;
 
     for (const section of sections) {

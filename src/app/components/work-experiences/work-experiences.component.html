@@ -5,7 +5,7 @@
 >
   <div class="site-container">
     <div class="experience-layout">
-      <div class="experience-intro">
+      <header class="experience-intro">
         <div class="intro-inner">
           <span class="experience-eyebrow">
             {{ "experience.eyebrow" | translate }}
@@ -22,16 +22,8 @@
           <p class="experience-description">
             {{ "experience.description" | translate }}
           </p>
-
-          <!-- <div class="experience-note">
-            <span class="note-line" aria-hidden="true"></span>
-
-            <p>
-              {{ "experience.note" | translate }}
-            </p>
-          </div> -->
         </div>
-      </div>
+      </header>
 
       <div class="experience-list">
         @for (
@@ -39,50 +31,40 @@
           track exp.titleKey + exp.dateKey;
           let index = $index
         ) {
-          <article class="experience-item" [class.is-current]="exp.current">
-            <div class="experience-rail" aria-hidden="true">
-              <span class="experience-index"> 0{{ index + 1 }} </span>
-
-              <span class="rail-dot"></span>
+          <article class="experience-item">
+            <div class="experience-index" aria-hidden="true">
+              0{{ index + 1 }}
             </div>
 
-            <div class="experience-card">
-              <div class="experience-top">
-                <div class="experience-heading">
-                  <span class="experience-icon" aria-hidden="true">
-                    <i [class]="'bi ' + exp.icon"></i>
-                  </span>
+            <div class="experience-main">
+              <div class="experience-heading">
+                <div class="experience-title-row">
+                  <h3>
+                    {{ exp.titleKey | translate }}
+                  </h3>
 
-                  <div>
-                    <div class="title-row">
-                      <h3>
-                        {{ exp.titleKey | translate }}
-                      </h3>
+                  @if (exp.current) {
+                    <span class="current-status">
+                      <span class="current-dot" aria-hidden="true"></span>
 
-                      @if (exp.current) {
-                        <span class="current-badge">
-                          <span class="current-dot"></span>
-
-                          {{ "experience.current" | translate }}
-                        </span>
-                      }
-                    </div>
-
-                    <p class="organization">
-                      {{ exp.organizationKey | translate }}
-                    </p>
-                  </div>
+                      {{ "experience.current" | translate }}
+                    </span>
+                  }
                 </div>
 
-                <div class="experience-meta">
-                  <span class="experience-date">
-                    {{ exp.dateKey | translate }}
-                  </span>
+                <p class="organization">
+                  {{ exp.organizationKey | translate }}
+                </p>
+              </div>
 
-                  <span class="experience-type">
-                    {{ exp.typeKey | translate }}
-                  </span>
-                </div>
+              <div class="experience-meta">
+                <span class="experience-date">
+                  {{ exp.dateKey | translate }}
+                </span>
+
+                <span class="experience-type">
+                  {{ exp.typeKey | translate }}
+                </span>
               </div>
 
               <div class="experience-body">

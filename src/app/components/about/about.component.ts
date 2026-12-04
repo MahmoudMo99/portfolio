@@ -2,7 +2,6 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 
 interface FocusItem {
-  icon: string;
   titleKey: string;
   descriptionKey: string;
 }
@@ -23,19 +22,16 @@ interface EducationItem {
 export class AboutComponent {
   readonly focusItems: readonly FocusItem[] = [
     {
-      icon: 'bi-braces',
-      titleKey: 'about.focus.angular.title',
-      descriptionKey: 'about.focus.angular.description',
+      titleKey: 'about.focus.structure.title',
+      descriptionKey: 'about.focus.structure.description',
     },
     {
-      icon: 'bi-display',
-      titleKey: 'about.focus.ui.title',
-      descriptionKey: 'about.focus.ui.description',
+      titleKey: 'about.focus.product.title',
+      descriptionKey: 'about.focus.product.description',
     },
     {
-      icon: 'bi-diagram-3',
-      titleKey: 'about.focus.api.title',
-      descriptionKey: 'about.focus.api.description',
+      titleKey: 'about.focus.experience.title',
+      descriptionKey: 'about.focus.experience.description',
     },
   ];
 

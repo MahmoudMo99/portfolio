@@ -7,7 +7,6 @@ interface WorkExperience {
   dateKey: string;
   typeKey: string;
   descriptionKeys: readonly string[];
-  icon: string;
   reviewLink?: string;
   current?: boolean;
 }
@@ -26,7 +25,6 @@ export class WorkExperiencesComponent {
       organizationKey: 'experience.items.iti.organization',
       dateKey: 'experience.items.iti.date',
       typeKey: 'experience.items.iti.type',
-      icon: 'bi-mortarboard',
       current: true,
       descriptionKeys: [
         'experience.items.iti.description1',
@@ -38,11 +36,9 @@ export class WorkExperiencesComponent {
       organizationKey: 'experience.items.educationPlatform.organization',
       dateKey: 'experience.items.educationPlatform.date',
       typeKey: 'experience.items.educationPlatform.type',
-      icon: 'bi-code-slash',
       descriptionKeys: [
         'experience.items.educationPlatform.description1',
         'experience.items.educationPlatform.description2',
-        'experience.items.educationPlatform.description3',
       ],
     },
     {
@@ -50,7 +46,6 @@ export class WorkExperiencesComponent {
       organizationKey: 'experience.items.webflow.organization',
       dateKey: 'experience.items.webflow.date',
       typeKey: 'experience.items.webflow.type',
-      icon: 'bi-window-sidebar',
       descriptionKeys: [
         'experience.items.webflow.description1',
         'experience.items.webflow.description2',
@@ -61,7 +56,6 @@ export class WorkExperiencesComponent {
       organizationKey: 'experience.items.eyouth.organization',
       dateKey: 'experience.items.eyouth.date',
       typeKey: 'experience.items.eyouth.type',
-      icon: 'bi-person-video3',
       descriptionKeys: [
         'experience.items.eyouth.description1',
         'experience.items.eyouth.description2',
@@ -72,7 +66,6 @@ export class WorkExperiencesComponent {
       organizationKey: 'experience.items.booking.organization',
       dateKey: 'experience.items.booking.date',
       typeKey: 'experience.items.booking.type',
-      icon: 'bi-braces',
       reviewLink: 'https://mostaql.com/u/Mahmoud_7oda_9/reviews/8202653',
       descriptionKeys: [
         'experience.items.booking.description1',
@@ -84,7 +77,6 @@ export class WorkExperiencesComponent {
       organizationKey: 'experience.items.ux.organization',
       dateKey: 'experience.items.ux.date',
       typeKey: 'experience.items.ux.type',
-      icon: 'bi-pencil-square',
       reviewLink: 'https://mostaql.com/u/Mahmoud_7oda_9/reviews/8076027',
       descriptionKeys: ['experience.items.ux.description1'],
     },

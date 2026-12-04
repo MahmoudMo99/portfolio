@@ -29,16 +29,16 @@ export class FooterComponent {
       href: '#home',
     },
     {
-      labelKey: 'footer.navigation.about',
-      href: '#about',
+      labelKey: 'footer.navigation.projects',
+      href: '#portfolio',
     },
     {
       labelKey: 'footer.navigation.experience',
       href: '#experience',
     },
     {
-      labelKey: 'footer.navigation.projects',
-      href: '#portfolio',
+      labelKey: 'footer.navigation.about',
+      href: '#about',
     },
     {
       labelKey: 'footer.navigation.skills',

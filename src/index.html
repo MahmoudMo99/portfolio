@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
 
     <title>
-      Mahmoud Mohamed | Software Engineer & Angular Frontend Developer
+      Mahmoud Mohamed | Software Engineer &amp; Angular Frontend Developer
     </title>
 
     <base href="/" />
@@ -13,11 +13,12 @@
 
     <meta
       name="description"
-      content="Portfolio of Mahmoud Mohamed, a Software Engineer and Angular Frontend Developer building responsive, maintainable web applications, dashboards, RTL interfaces, and API-driven experiences using Angular, TypeScript, RxJS, and REST APIs."
+      content="Portfolio of Mahmoud Mohamed, a Software Engineer and Angular Frontend Developer building maintainable web products, dashboards, RTL experiences, PWAs, and API-driven applications."
     />
 
     <meta name="author" content="Mahmoud Mohamed" />
     <meta name="robots" content="index, follow" />
+    <meta name="color-scheme" content="light dark" />
 
     <link
       rel="canonical"
@@ -26,12 +27,12 @@
 
     <meta
       property="og:title"
-      content="Mahmoud Mohamed | Software Engineer & Angular Frontend Developer"
+      content="Mahmoud Mohamed | Software Engineer &amp; Angular Frontend Developer"
     />
 
     <meta
       property="og:description"
-      content="Explore selected Angular and full-stack projects covering dashboards, Arabic RTL interfaces, e-commerce, API-driven applications, and AI-powered experiences."
+      content="Selected Angular projects across dashboards, Arabic RTL experiences, PWAs, real-time interaction, REST APIs, and AI-powered applications."
     />
 
     <meta property="og:type" content="website" />
@@ -43,6 +44,7 @@
 
     <meta property="og:site_name" content="Mahmoud Mohamed Portfolio" />
     <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_EG" />
 
     <meta
       property="og:image"
@@ -60,12 +62,12 @@
 
     <meta
       name="twitter:title"
-      content="Mahmoud Mohamed | Software Engineer & Angular Frontend Developer"
+      content="Mahmoud Mohamed | Software Engineer &amp; Angular Frontend Developer"
     />
 
     <meta
       name="twitter:description"
-      content="Angular and full-stack projects covering dashboards, RTL interfaces, e-commerce, REST APIs, and AI-powered web applications."
+      content="Selected Angular projects across dashboards, Arabic RTL experiences, PWAs, real-time interaction, REST APIs, and AI-powered applications."
     />
 
     <meta
@@ -78,7 +80,7 @@
       content="Mahmoud Mohamed - Software Engineer and Angular Frontend Developer"
     />
 
-    <meta name="theme-color" content="#f7f9fc" />
+    <meta name="theme-color" content="#f7f7f5" />
 
     <link
       rel="icon"
@@ -96,6 +98,15 @@
     />
 
     <link
+      rel="preload"
+      as="image"
+      href="/images/mahmoud.jpg"
+      fetchpriority="high"
+    />
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+    <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
     />
@@ -111,8 +122,13 @@
 
     <script>
       (() => {
-        const theme = localStorage.getItem("portfolio-theme");
-        const language = localStorage.getItem("portfolio-language");
+        let theme = null;
+        let language = null;
+
+        try {
+          theme = localStorage.getItem("portfolio-theme");
+          language = localStorage.getItem("portfolio-language");
+        } catch {}
 
         const resolvedTheme =
           theme === "light" || theme === "dark"
@@ -122,7 +138,6 @@
               : "light";
 
         const resolvedLanguage = language === "ar" ? "ar" : "en";
-
         const root = document.documentElement;
 
         root.dataset.theme = resolvedTheme;
@@ -134,7 +149,7 @@
           .querySelector('meta[name="theme-color"]')
           ?.setAttribute(
             "content",
-            resolvedTheme === "dark" ? "#07111f" : "#f7f9fc",
+            resolvedTheme === "dark" ? "#0c0d0f" : "#f7f7f5",
           );
       })();
     </script>
@@ -146,6 +161,7 @@
         "name": "Mahmoud Mohamed",
         "jobTitle": "Software Engineer and Angular Frontend Developer",
         "url": "https://mahmoud-mohamed-portfolio.vercel.app/",
+        "image": "https://mahmoud-mohamed-portfolio.vercel.app/images/mahmoud.jpg",
         "email": "mailto:mahmoud.mmi.dev@gmail.com",
         "sameAs": [
           "https://github.com/MahmoudMo99",
@@ -161,12 +177,16 @@
           "Angular Signals",
           "Standalone Components",
           "Reactive Forms",
-          "REST APIs",
+          "REST API Integration",
+          "Progressive Web Applications",
           "Responsive Web Design",
           "Arabic RTL Interfaces",
           "SCSS",
+          "HTML5 Canvas",
+          "MediaPipe",
           "Node.js",
-          "Express.js"
+          "Express.js",
+          "MongoDB"
         ]
       }
     </script>

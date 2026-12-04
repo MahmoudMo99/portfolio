@@ -1,4 +1,5 @@
 import {
+  afterNextRender,
   ChangeDetectionStrategy,
   Component,
   HostListener,
@@ -16,9 +17,26 @@ import { TranslatePipe } from '@ngx-translate/core';
 export class ScrollToTopComponent {
   readonly isVisible = signal(false);
 
+  private scrollFramePending = false;
+
+  constructor() {
+    afterNextRender(() => {
+      this.updateVisibility();
+    });
+  }
+
   @HostListener('window:scroll')
   onScroll(): void {
-    this.isVisible.set(window.scrollY > 600);
+    if (this.scrollFramePending) {
+      return;
+    }
+
+    this.scrollFramePending = true;
+
+    requestAnimationFrame(() => {
+      this.updateVisibility();
+      this.scrollFramePending = false;
+    });
   }
 
   scrollToTop(): void {
@@ -30,5 +48,13 @@ export class ScrollToTopComponent {
       top: 0,
       behavior: prefersReducedMotion ? 'auto' : 'smooth',
     });
+  }
+
+  private updateVisibility(): void {
+    const nextValue = window.scrollY > 600;
+
+    if (this.isVisible() !== nextValue) {
+      this.isVisible.set(nextValue);
+    }
   }
 }

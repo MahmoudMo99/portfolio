@@ -11,11 +11,7 @@
         [attr.aria-label]="'header.brand.homeLabel' | translate"
         (click)="navigateTo('home')"
       >
-        <span class="brand-photo">
-          <img src="/images/mahmoud.jpg" alt="" width="40" height="40" />
-
-          <span class="brand-status" aria-hidden="true"></span>
-        </span>
+        <span class="brand-mark" aria-hidden="true">MM</span>
 
         <span class="brand-copy">
           <span class="brand-name">
@@ -52,47 +48,39 @@
       </nav>
 
       <div class="header-actions">
-        <div class="utility-group">
-          <button
-            type="button"
-            class="utility-button language-button"
-            [attr.aria-label]="'header.language.switch' | translate"
-            [attr.title]="'header.language.switch' | translate"
-            (click)="toggleLanguage()"
-          >
-            <i class="bi bi-translate" aria-hidden="true"></i>
+        <button
+          type="button"
+          class="header-utility language-button"
+          [attr.aria-label]="'header.language.switch' | translate"
+          [attr.title]="'header.language.switch' | translate"
+          (click)="toggleLanguage()"
+        >
+          <i class="bi bi-translate" aria-hidden="true"></i>
 
-            <span>
-              {{ "header.language.short" | translate }}
-            </span>
-          </button>
+          <span>
+            {{ "header.language.short" | translate }}
+          </span>
+        </button>
 
-          <span class="utility-divider" aria-hidden="true"></span>
-
-          <button
-            type="button"
-            class="utility-button theme-button"
-            [attr.aria-label]="
-              (themeService.isDark()
-                ? 'header.theme.light'
-                : 'header.theme.dark'
-              ) | translate
-            "
-            [attr.title]="
-              (themeService.isDark()
-                ? 'header.theme.light'
-                : 'header.theme.dark'
-              ) | translate
-            "
-            (click)="toggleTheme()"
-          >
-            @if (themeService.isDark()) {
-              <i class="bi bi-sun" aria-hidden="true"></i>
-            } @else {
-              <i class="bi bi-moon-stars" aria-hidden="true"></i>
-            }
-          </button>
-        </div>
+        <button
+          type="button"
+          class="header-utility theme-button"
+          [attr.aria-label]="
+            (themeService.isDark() ? 'header.theme.light' : 'header.theme.dark')
+              | translate
+          "
+          [attr.title]="
+            (themeService.isDark() ? 'header.theme.light' : 'header.theme.dark')
+              | translate
+          "
+          (click)="toggleTheme()"
+        >
+          @if (themeService.isDark()) {
+            <i class="bi bi-sun" aria-hidden="true"></i>
+          } @else {
+            <i class="bi bi-moon-stars" aria-hidden="true"></i>
+          }
+        </button>
 
         <a
           href="/cv/Mahmoud.Mohamed.CV.pdf"
@@ -104,7 +92,7 @@
             {{ "header.cv.label" | translate }}
           </span>
 
-          <i class="bi bi-arrow-down-right" aria-hidden="true"></i>
+          <i class="bi bi-download" aria-hidden="true"></i>
         </a>
 
         <button
@@ -131,7 +119,7 @@
       >
         <nav [attr.aria-label]="'header.navigation.mobileLabel' | translate">
           <ul class="mobile-nav-list">
-            @for (link of navLinks; track link.id) {
+            @for (link of navLinks; track link.id; let index = $index) {
               <li>
                 <a
                   class="mobile-nav-link"
@@ -142,71 +130,77 @@
                   "
                   (click)="navigateTo(link.id)"
                 >
-                  <span>
+                  <span class="mobile-link-index" aria-hidden="true">
+                    0{{ index + 1 }}
+                  </span>
+
+                  <span class="mobile-link-label">
                     {{ link.translationKey | translate }}
                   </span>
 
-                  <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  <i class="bi bi-chevron-right" aria-hidden="true"></i>
                 </a>
               </li>
             }
           </ul>
         </nav>
 
-        <div class="mobile-controls">
-          <button
-            type="button"
-            class="mobile-control"
-            [attr.aria-label]="'header.language.switch' | translate"
-            (click)="toggleLanguage()"
-          >
-            <i class="bi bi-translate" aria-hidden="true"></i>
+        <div class="mobile-footer">
+          <div class="mobile-controls">
+            <button
+              type="button"
+              class="mobile-control"
+              [attr.aria-label]="'header.language.switch' | translate"
+              (click)="toggleLanguage()"
+            >
+              <i class="bi bi-translate" aria-hidden="true"></i>
 
+              <span>
+                {{ "header.language.mobile" | translate }}
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="mobile-control"
+              [attr.aria-label]="
+                (themeService.isDark()
+                  ? 'header.theme.light'
+                  : 'header.theme.dark'
+                ) | translate
+              "
+              (click)="toggleTheme()"
+            >
+              @if (themeService.isDark()) {
+                <i class="bi bi-sun" aria-hidden="true"></i>
+
+                <span>
+                  {{ "header.theme.lightLabel" | translate }}
+                </span>
+              } @else {
+                <i class="bi bi-moon-stars" aria-hidden="true"></i>
+
+                <span>
+                  {{ "header.theme.darkLabel" | translate }}
+                </span>
+              }
+            </button>
+          </div>
+
+          <a
+            href="/cv/Mahmoud.Mohamed.CV.pdf"
+            download="Mahmoud.Mohamed.CV.pdf"
+            class="mobile-resume"
+            [attr.aria-label]="'header.cv.ariaLabel' | translate"
+            (click)="closeMenu()"
+          >
             <span>
-              {{ "header.language.mobile" | translate }}
+              {{ "header.cv.download" | translate }}
             </span>
-          </button>
 
-          <button
-            type="button"
-            class="mobile-control"
-            [attr.aria-label]="
-              (themeService.isDark()
-                ? 'header.theme.light'
-                : 'header.theme.dark'
-              ) | translate
-            "
-            (click)="toggleTheme()"
-          >
-            @if (themeService.isDark()) {
-              <i class="bi bi-sun" aria-hidden="true"></i>
-
-              <span>
-                {{ "header.theme.lightLabel" | translate }}
-              </span>
-            } @else {
-              <i class="bi bi-moon-stars" aria-hidden="true"></i>
-
-              <span>
-                {{ "header.theme.darkLabel" | translate }}
-              </span>
-            }
-          </button>
+            <i class="bi bi-download" aria-hidden="true"></i>
+          </a>
         </div>
-
-        <a
-          href="/cv/Mahmoud.Mohamed.CV.pdf"
-          download="Mahmoud.Mohamed.CV.pdf"
-          class="mobile-resume"
-          [attr.aria-label]="'header.cv.ariaLabel' | translate"
-          (click)="closeMenu()"
-        >
-          <span>
-            {{ "header.cv.download" | translate }}
-          </span>
-
-          <i class="bi bi-download" aria-hidden="true"></i>
-        </a>
       </div>
     </div>
   </div>

@@ -14,13 +14,14 @@ interface PortfolioProject {
 
 @Component({
   selector: 'app-portfolio',
-  standalone: true,
   imports: [TranslatePipe],
   templateUrl: './portfolio.component.html',
   styleUrl: './portfolio.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class PortfolioComponent {
+  readonly visibleSkillCount = 5;
+
   readonly projects: readonly PortfolioProject[] = [
     {
       titleKey: 'portfolio.projects.qurb.title',
