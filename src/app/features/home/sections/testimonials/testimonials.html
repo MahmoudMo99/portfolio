@@ -1,0 +1,86 @@
+<section
+  id="testimonials"
+  class="section testimonials-section"
+  aria-labelledby="testimonials-title"
+>
+  <div class="container">
+    <div class="testimonials-heading">
+      <span class="section-eyebrow">
+        {{ 'testimonials.eyebrow' | translate }}
+      </span>
+
+      <h2 id="testimonials-title" class="section-title">
+        {{ 'testimonials.title.before' | translate }}
+
+        <span> {{ 'testimonials.title.highlight' | translate }} </span>
+      </h2>
+    </div>
+
+    <div class="testimonials-grid">
+      @for (testimonial of testimonials; track testimonial.id) {
+      <article
+        class="testimonial-card"
+        [attr.aria-labelledby]="'testimonial-' + testimonial.id"
+      >
+        <div class="testimonial-header">
+          <div class="quote-icon">
+            <svg lucideQuote [size]="24" aria-hidden="true"></svg>
+          </div>
+
+          <div
+            class="testimonial-rating"
+            [attr.aria-label]="
+                'testimonials.rating'
+                  | translate: { rating: testimonial.rating }
+              "
+          >
+            <svg lucideStar [size]="17" aria-hidden="true"></svg>
+
+            <span dir="ltr" aria-hidden="true">
+              {{ testimonial.rating }} / 5
+            </span>
+          </div>
+        </div>
+
+        <blockquote
+          class="testimonial-quote"
+          [attr.lang]="testimonial.language"
+          [attr.dir]="testimonial.language === 'ar' ? 'rtl' : 'ltr'"
+        >
+          {{ testimonial.quote }}
+        </blockquote>
+
+        <div class="testimonial-footer">
+          <div class="testimonial-source">
+            <h3 [id]="'testimonial-' + testimonial.id">
+              {{ testimonial.project[lang()] }}
+            </h3>
+
+            <span class="client-name"> {{ testimonial.client[lang()] }} </span>
+          </div>
+
+          <a
+            class="review-link"
+            [href]="testimonial.reviewLink"
+            target="_blank"
+            rel="noopener noreferrer"
+            [attr.aria-label]="
+                ('testimonials.actions.reviewAria' | translate) +
+                ' ' + testimonial.project[lang()]
+              "
+          >
+            {{ 'testimonials.actions.review' | translate }}
+
+            <svg
+              lucideArrowUpRight
+              class="external-arrow"
+              [size]="16"
+              aria-hidden="true"
+            ></svg>
+          </a>
+        </div>
+      </article>
+      }
+    </div>
+  </div>
+</section>

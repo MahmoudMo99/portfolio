@@ -1,0 +1,89 @@
+<footer id="footer" class="footer">
+  <div class="container">
+    <div class="footer-main">
+      <a
+        href="#home"
+        class="brand"
+        [attr.aria-label]="'header.brand.homeLabel' | translate"
+      >
+        <span class="brand-mark" dir="ltr" aria-hidden="true">
+          MM<span>.</span>
+        </span>
+
+        <span class="brand-content">
+          <strong> {{ 'header.brand.name' | translate }} </strong>
+
+          <small> {{ 'header.brand.role' | translate }} </small>
+        </span>
+      </a>
+
+      <div
+        class="footer-social"
+        role="group"
+        [attr.aria-label]="'footer.social.ariaLabel' | translate"
+      >
+        <a
+          class="social-link"
+          [href]="contact.github"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span lang="en">GitHub</span>
+
+          <svg
+            lucideArrowUpRight
+            class="external-arrow"
+            [size]="14"
+            aria-hidden="true"
+          ></svg>
+        </a>
+
+        <a
+          class="social-link"
+          [href]="contact.linkedin"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span lang="en">LinkedIn</span>
+
+          <svg
+            lucideArrowUpRight
+            class="external-arrow"
+            [size]="14"
+            aria-hidden="true"
+          ></svg>
+        </a>
+
+        <a
+          class="email-link"
+          [href]="'mailto:' + contact.email"
+          [attr.aria-label]="'footer.social.email' | translate"
+          [attr.title]="'footer.social.email' | translate"
+        >
+          <svg lucideMail [size]="19" aria-hidden="true"></svg>
+        </a>
+      </div>
+    </div>
+
+    <nav
+      class="footer-navigation"
+      [attr.aria-label]="'footer.navigation.ariaLabel' | translate"
+    >
+      @for (item of navigation; track item.id) { @if (item.id === 'contact') {
+      <a href="#research"> {{ 'footer.navigation.research' | translate }} </a>
+      }
+
+      <a [href]="'#' + item.id"> {{ item.label | translate }} </a>
+      }
+    </nav>
+
+    <div class="footer-bottom">
+      <p class="copyright">
+        © {{ currentYear }} {{ 'header.brand.name' | translate }}. {{
+        'footer.copyright' | translate }}
+      </p>
+
+      <p class="built-with">{{ 'footer.builtWith' | translate }}</p>
+    </div>
+  </div>
+</footer>

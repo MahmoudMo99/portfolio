@@ -1,0 +1,181 @@
+<header #headerElement class="header" [class.is-scrolled]="isScrolled()">
+  <div class="container header-inner">
+    <a
+      class="brand"
+      href="#home"
+      [attr.aria-label]="'header.brand.homeLabel' | translate"
+      (click)="navigateTo('home')"
+    >
+      <div class="brand-mark" dir="ltr" aria-hidden="true">
+        <span class="brand-monogram">MM<span>.</span></span>
+      </div>
+
+      <div class="brand-content">
+        <span class="brand-name"> {{ 'header.brand.name' | translate }} </span>
+
+        <span class="brand-role"> {{ 'header.brand.role' | translate }} </span>
+      </div>
+    </a>
+
+    <nav
+      #mainNavigation
+      id="main-navigation"
+      class="navigation"
+      [class.is-open]="mobileMenuOpen()"
+      [attr.inert]="isCompact() && !mobileMenuOpen() ? '' : null"
+      [attr.aria-label]="'header.navigation.label' | translate"
+    >
+      @for (item of navigation; track item.id) {
+      <a
+        class="nav-link"
+        [href]="'#' + item.id"
+        [class.active]="activeSection() === item.id"
+        [attr.aria-current]="activeSection() === item.id ? 'location' : null"
+        (click)="navigateTo(item.id)"
+      >
+        {{ item.label | translate }}
+
+        <svg
+          lucideChevronRight
+          class="nav-arrow"
+          [size]="16"
+          aria-hidden="true"
+        ></svg>
+      </a>
+      }
+
+      <div class="mobile-cv">
+        <a
+          class="button button-primary"
+          href="/cv/Mahmoud.Mohamed.CV.pdf"
+          download="Mahmoud.Mohamed.CV.pdf"
+          [attr.aria-label]="'header.cv.ariaLabel' | translate"
+          (click)="closeMobileMenu()"
+        >
+          <svg lucideDownload [size]="17" aria-hidden="true"></svg>
+
+          {{ 'header.cv.download' | translate }}
+        </a>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <div
+        #themeControl
+        class="theme-control"
+        (focusout)="onThemeFocusOut($event)"
+      >
+        <button
+          #themeButton
+          type="button"
+          class="utility-button theme-trigger"
+          [class.is-active]="themeMenuOpen()"
+          [attr.aria-expanded]="themeMenuOpen()"
+          [attr.aria-label]="'header.theme.label' | translate"
+          aria-controls="theme-dropdown"
+          (click)="toggleThemeMenu()"
+        >
+          @switch (themeService.mode()) { @case ('light') {
+          <svg lucideSun [size]="18" aria-hidden="true"></svg>
+          } @case ('dark') {
+          <svg lucideMoon [size]="18" aria-hidden="true"></svg>
+          } @case ('system') {
+          <svg lucideMonitor [size]="18" aria-hidden="true"></svg>
+          } }
+
+          <svg
+            lucideChevronDown
+            class="theme-chevron"
+            [class.rotated]="themeMenuOpen()"
+            [size]="12"
+            aria-hidden="true"
+          ></svg>
+        </button>
+
+        <div
+          id="theme-dropdown"
+          class="theme-dropdown"
+          [class.is-open]="themeMenuOpen()"
+          [attr.inert]="themeMenuOpen() ? null : ''"
+          role="group"
+          [attr.aria-label]="'header.theme.label' | translate"
+        >
+          <span class="dropdown-label">
+            {{ 'header.theme.label' | translate }}
+          </span>
+
+          @for (mode of themeModes; track mode) {
+          <button
+            type="button"
+            class="theme-option"
+            [class.selected]="themeService.mode() === mode"
+            [attr.aria-pressed]="themeService.mode() === mode"
+            (click)="changeTheme(mode)"
+          >
+            @switch (mode) { @case ('light') {
+            <svg lucideSun [size]="17" aria-hidden="true"></svg>
+            } @case ('dark') {
+            <svg lucideMoon [size]="17" aria-hidden="true"></svg>
+            } @case ('system') {
+            <svg lucideMonitor [size]="17" aria-hidden="true"></svg>
+            } }
+
+            <span class="option-label">
+              {{ 'header.theme.' + mode + 'Label' | translate }}
+            </span>
+
+            @if (themeService.mode() === mode) {
+            <svg lucideCheck [size]="16" aria-hidden="true"></svg>
+            }
+          </button>
+          }
+        </div>
+      </div>
+
+      <span class="actions-divider" aria-hidden="true"></span>
+
+      <button
+        type="button"
+        class="utility-button language-button"
+        [attr.aria-label]="'header.language.switch' | translate"
+        [attr.aria-busy]="languageService.isChanging()"
+        (click)="toggleLanguage()"
+      >
+        <span [attr.lang]="languageService.isArabic() ? 'en' : 'ar'">
+          {{ languageService.isArabic() ? 'EN' : 'عربي' }}
+        </span>
+      </button>
+
+      <a
+        class="button button-primary desktop-cv"
+        href="/cv/Mahmoud.Mohamed.CV.pdf"
+        download="Mahmoud.Mohamed.CV.pdf"
+        [attr.aria-label]="'header.cv.ariaLabel' | translate"
+      >
+        {{ 'header.cv.label' | translate }}
+
+        <svg lucideDownload [size]="16" aria-hidden="true"></svg>
+      </a>
+
+      <button
+        #menuButton
+        type="button"
+        class="utility-button menu-button"
+        [class.is-active]="mobileMenuOpen()"
+        aria-controls="main-navigation"
+        [attr.aria-expanded]="mobileMenuOpen()"
+        [attr.aria-label]="
+          (mobileMenuOpen() ? 'header.menu.close' : 'header.menu.open')
+            | translate
+        "
+        (click)="toggleMobileMenu()"
+      >
+        @if (mobileMenuOpen()) {
+        <svg lucideX [size]="22" aria-hidden="true"></svg>
+        } @else {
+        <svg lucideMenu [size]="22" aria-hidden="true"></svg>
+        }
+      </button>
+    </div>
+  </div>
+</header>

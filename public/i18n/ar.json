@@ -26,10 +26,12 @@
       "mobile": "English"
     },
     "theme": {
+      "label": "المظهر",
       "light": "التبديل إلى الوضع الفاتح",
       "dark": "التبديل إلى الوضع الداكن",
       "lightLabel": "الوضع الفاتح",
-      "darkLabel": "الوضع الداكن"
+      "darkLabel": "الوضع الداكن",
+      "systemLabel": "إعدادات النظام"
     },
     "cv": {
       "label": "السيرة الذاتية",
@@ -37,16 +39,16 @@
       "ariaLabel": "تحميل السيرة الذاتية لمحمود محمد"
     }
   },
+
   "hero": {
-    "availability": "متاح لفرص Angular وFrontend",
+    "availability": "متاح لفرص العمل في Angular وFrontend",
     "title": {
-      "before": "أبني منتجات Angular",
-      "highlight": "تظل واضحة مع توسعها."
+      "before": "أطوّر تطبيقات Angular",
+      "highlight": "قابلة للتوسع."
     },
     "description": {
-      "beforeName": "أنا",
-      "name": "محمود محمد",
-      "afterName": "، مهندس برمجيات ومطور Angular أركز على تحويل متطلبات المنتجات إلى واجهات قابلة للصيانة، ولوحات تحكم، وتجارب RTL، وتطبيقات متكاملة مع الـ APIs."
+      "role": "مهندس برمجيات ومطور واجهات أمامية متخصص في Angular.",
+      "summary": "أركز على بناء منتجات رقمية قابلة للصيانة والتوسع، من خلال بنية برمجية منظمة، وواجهات مدروسة، وتنفيذ موثوق يراعي سهولة الاستخدام وإمكانية الوصول."
     },
     "actions": {
       "projects": "استكشف مشاريعي",
@@ -57,134 +59,46 @@
     },
     "card": {
       "imageAlt": "محمود محمد",
-      "roleLabel": "أركز على",
-      "role": "هندسة منتجات Angular",
       "currentLabel": "العمل الحالي",
-      "currentValue": "External Instructor في ITI"
+      "currentValue": "مدرب خارجي بمعهد تكنولوجيا المعلومات ITI",
+      "researchLabel": "الرحلة الأكاديمية",
+      "researchTitle": "رحلتي البحثية في الماجستير",
+      "researchAriaLabel": "استكشف رحلتي البحثية في الماجستير (يفتح في علامة تبويب جديدة)"
     }
   },
+
   "about": {
     "eyebrow": "عني",
     "title": {
-      "before": "الـ Frontend أكبر من مجرد",
-      "highlight": "واجهة."
-    },
-    "description": "أتعامل مع تطوير الـ Frontend باعتباره جزءًا من المنتج والنظام الهندسي المحيط به، مع الموازنة بين البنية وسهولة الاستخدام وقابلية الصيانة ومتطلبات كل Feature.",
-    "story": {
-      "label": "طريقة تفكيري",
-      "title": "الواجهة الجيدة تبدأ غالبًا بفهم المشكلة التي تقف خلفها.",
-      "paragraph1": "قبل التفكير في الـ Components أو الشاشات، أحاول فهم مكان الـ Feature داخل المنتج، والـ Workflow، والبيانات، ورحلة المستخدم، والعلاقة بين أجزاء التطبيق المختلفة.",
-      "paragraph2": "بعد ذلك أركز على بناء Angular منظم، وتنفيذ قابل لإعادة الاستخدام، وسلوك واضح، وواجهات تظل عملية مع تطور المتطلبات."
+      "before": "المهندس",
+      "highlight": "خلف هذه الأعمال."
     },
     "focus": {
-      "ariaLabel": "مبادئ العمل الهندسي",
-      "structure": {
-        "title": "البنية قبل التعقيد",
-        "description": "حدود واضحة بين الأجزاء، وعناصر قابلة لإعادة الاستخدام، وكود يظل مفهومًا مع نمو الـ Features."
-      },
-      "product": {
-        "title": "Frontend يفهم المنتج",
-        "description": "أفكر في الـ Workflow وهدف المستخدم خلف الشاشة، وليس في شكل الشاشة فقط."
-      },
-      "experience": {
-        "title": "مصمم للاستخدام الحقيقي",
-        "description": "التجاوب وRTL وحالات الـ APIs والـ Edge Cases وقابلية الصيانة جزء من التنفيذ منذ البداية."
-      }
+      "ariaLabel": "مبادئ العمل الهندسي"
     },
     "education": {
-      "label": "التعليم والتدريب",
-      "title": "أساس أكاديمي تدعمه الممارسة.",
-      "description": "دراسة في علوم الحاسب إلى جانب تدريب Full Stack مكثف وتطوير عملي مستمر.",
-      "items": {
-        "master": {
-          "date": "2025 — حتى الآن",
-          "title": "ماجستير في علوم الحاسب",
-          "detail1": "كلية الحاسبات والمعلومات",
-          "detail2": "جامعة أسيوط"
-        },
-        "iti": {
-          "date": "12/2024 — 05/2025",
-          "title": "برنامج التدريب المكثف — MEARN Stack",
-          "detail1": "Full-Stack Web Development",
-          "detail2": "معهد تكنولوجيا المعلومات ITI"
-        },
-        "bachelor": {
-          "date": "2020 — 2024",
-          "title": "بكالوريوس الحاسبات والمعلومات",
-          "detail1": "قسم علوم الحاسب",
-          "detail2": "جامعة جنوب الوادي"
-        }
-      }
+      "label": "التعليم والتدريب"
     }
   },
+
   "experience": {
-    "eyebrow": "الخبرات",
+    "eyebrow": "المسار المهني",
     "title": {
-      "before": "خبرة بُنيت من",
-      "highlight": "المنتجات والعملاء والتدريب."
+      "before": "الخبرات",
+      "highlight": "المهنية"
     },
-    "description": "خبرة تجمع بين تطوير المنتجات، وتنفيذ مشاريع العملاء، والتدريب التقني، والإرشاد العملي في بيئات عمل وتعلّم حقيقية.",
     "current": "حاليًا",
     "actions": {
       "clientReview": "عرض تقييم العميل"
-    },
-    "items": {
-      "iti": {
-        "title": "External Instructor",
-        "organization": "معهد تكنولوجيا المعلومات ITI",
-        "date": "07/2025 — حتى الآن",
-        "type": "Part-Time",
-        "description1": "أقدم تدريبًا عمليًا في تطوير الويب عبر تقنيات MEARN Stack، بما يشمل Angular وReact وNode.js وExpress.js وMongoDB وHTML وCSS وJavaScript.",
-        "description2": "أرشد المتدربين خلال المشاريع والـ debugging ومراجعة الكود والتطبيق العملي لخصائص تطبيقات الويب."
-      },
-      "educationPlatform": {
-        "title": "Freelance Angular Developer",
-        "organization": "عميل خاص",
-        "date": "08/2026",
-        "type": "منصة امتحانات ومحاكاة",
-        "description1": "طورت واجهة Angular بالكامل لمنصة Online Examination وMock Exams، تشمل لوحات الإدارة وإدارة المواد والامتحانات وتدفقات أداء الطلاب للامتحانات.",
-        "description2": "نفذت واجهات محاكاة الامتحانات وإدارة المحاولات، ومكونات Angular قابلة لإعادة الاستخدام، وReactive Forms وRouting والتكامل مع REST APIs وBackend مبني باستخدام .NET."
-      },
-      "webflow": {
-        "title": "Freelance Webflow Developer",
-        "organization": "مستقل",
-        "date": "12/2025 — 01/2026",
-        "type": "تطوير وتحسين موقع",
-        "description1": "أعدت تصميم وتحسين موقع Webflow مع تطوير تجربة المستخدم والتجاوب على الموبايل وتحسين الـ On-Page SEO في الصفحات الرئيسية.",
-        "description2": "حسّنت بنية الصفحات والمسافات والخطوط والتنقل وسلوك الـ CTAs والاتساق البصري للموقع."
-      },
-      "eyouth": {
-        "title": "Freelancing Coach — Software Development",
-        "organization": "EYouth",
-        "date": "10/2024 — 04/2025",
-        "type": "مبادرة DEPI",
-        "description1": "أرشدت المشاركين في العمل الحر وبناء الـ Portfolio والتواصل مع العملاء وعرض المشاريع والاستعداد لفرص Freelance.",
-        "description2": "قدمت إرشادًا عمليًا ومهنيًا ضمن مبادرة رواد مصر الرقمية DEPI."
-      },
-      "booking": {
-        "title": "Freelance Angular Developer",
-        "organization": "مستقل",
-        "date": "11/2024 — 01/2025",
-        "type": "تطبيق إدارة حجوزات",
-        "description1": "طورت Frontend لتطبيق إدارة حجوزات يشمل الحجوزات والخدمات والموظفين وإدارة المواعيد المتاحة.",
-        "description2": "بنيت واجهات Angular متجاوبة باستخدام مكونات قابلة لإعادة الاستخدام وReactive Forms وRouting وGuards وInterceptors والتكامل مع REST APIs."
-      },
-      "ux": {
-        "title": "Freelance UI/UX & SRS Consultant",
-        "organization": "مستقل",
-        "date": "09/2024",
-        "type": "توثيق وتصميم UX",
-        "description1": "أنشأت مستند SRS وUX wireframes لتحديد تدفقات المستخدم وشاشات التطبيق والمتطلبات الأساسية للنظام."
-      }
     }
   },
+
   "portfolio": {
     "eyebrow": "أبرز المشاريع",
     "title": {
       "before": "مشاريع تشكّلت حول",
       "highlight": "متطلبات حقيقية."
     },
-    "description": "مجموعة مختارة من المنتجات والمشاريع التي كان فيها تصميم المعمارية، وسهولة الاستخدام، والأداء، ودعم RTL، والتفاعل اللحظي، والتكامل مع الـ APIs جزءًا أساسيًا من الحل.",
     "skillsLabel": "التقنيات المستخدمة",
     "actions": {
       "live": "عرض المشروع",
@@ -195,155 +109,74 @@
       "liveAria": "عرض المشروع مباشرة",
       "repositoryAria": "عرض مستودع GitHub لمشروع",
       "videoAria": "مشاهدة فيديو مشروع"
-    },
-    "projects": {
-      "qurb": {
-        "title": "قُرب | Qurb",
-        "category": "Angular · PWA",
-        "description": "تطبيق إسلامي عربي PWA يضم قراءة القرآن من مصحف المدينة مع دعم العمل دون اتصال، ومواقيت الصلاة، والأذكار، والأحاديث، والورد اليومي، والمفضلة."
-      },
-      "air2app": {
-        "title": "Air2App",
-        "category": "استوديو تفاعلي بإيماءات اليد",
-        "description": "استوديو إبداعي تفاعلي يعتمد على تتبّع حركة اليد للرسم في الهواء، والتعرّف على الأشكال وتحريكها وتدويرها، مع مؤثرات فيزيائية وتجربة بدون كاميرا."
-      },
-      "retailOps": {
-        "title": "RetailOps Admin Dashboard",
-        "category": "لوحة إدارة وتشغيل",
-        "description": "لوحة عمليات مبنية باستخدام Angular تشمل Authentication ونظام صلاحيات RBAC وإدارة البيانات والتحليلات ودعم اللغات وواجهات RTL المتجاوبة."
-      },
-      "touche": {
-        "title": "Touché de Gateau",
-        "category": "متجر إلكتروني عربي",
-        "description": "واجهة متجر إلكتروني عربية وRTL تشمل استعراض المنتجات والفلترة والسلة والـ Checkout، مع Feature-Based Architecture وإدارة للحالة باستخدام Signals."
-      },
-      "nova": {
-        "title": "Nova AI Learning Assistant",
-        "category": "AI · Full Stack",
-        "description": "مساعد تعليمي Full Stack مدعوم بالذكاء الاصطناعي مع Streaming لاستجابات Gemini، ومحادثات متعددة الرسائل، ودعم Markdown، وحفظ سجل المحادثات، وواجهة Angular متجاوبة."
-      },
-      "housing": {
-        "title": "University Campus Housing Management",
-        "category": "Full Stack",
-        "description": "نظام لإدارة المدن الجامعية يغطي إجراءات الطلاب واختيار الغرف والتوافر والمخالفات والتقارير وعمليات الإدارة."
-      }
     }
   },
+
   "skills": {
     "eyebrow": "التقنيات",
     "title": {
-      "before": "تقنيات مركزة لبناء",
-      "highlight": "منتجات ويب حقيقية."
+      "before": "المهارات",
+      "highlight": "والتقنيات."
     },
-    "description": "تمثل Angular تخصصي الأساسي في الـ Frontend، وتدعمها TypeScript والأنماط التفاعلية والتكامل مع الـ APIs وتقنيات المتصفح التفاعلية وأساسيات الـ Backend وأدوات الهندسة العملية.",
-    "primary": "التخصص الأساسي",
-    "focus": {
-      "label": "التخصص الرئيسي",
-      "value": "Angular Frontend Engineering"
-    },
-    "capabilities": {
-      "label": "ما تدعمه هذه التقنيات",
-      "items": {
-        "angular": "تطبيقات Angular وواجهات المنتجات",
-        "systems": "لوحات التحكم وأنظمة الأعمال",
-        "rtl": "تجارب المنتجات العربية ودعم RTL"
-      }
-    },
-    "categories": {
-      "angular": {
-        "title": "هندسة Angular",
-        "description": "الأنماط والبنية التي أستخدمها لبناء تطبيقات Angular منظمة وقابلة للصيانة."
-      },
-      "frontend": {
-        "title": "أساسيات الـ Frontend",
-        "description": "تقنيات الويب الأساسية لبناء واجهات متجاوبة وسهلة الاستخدام وقابلة للتكيف."
-      },
-      "interactive": {
-        "title": "الواجهات والبيانات والتفاعل",
-        "description": "مكتبات وBrowser APIs أستخدمها للتفاعل وعرض البيانات ودعم اللغات وبناء تجارب منتجات أكثر ثراءً."
-      },
-      "backend": {
-        "title": "Backend وAPIs والبيانات",
-        "description": "تقنيات Backend وAPIs وقواعد بيانات وخدمات خارجية أستخدمها في التطبيقات المتكاملة والـ Full Stack."
-      },
-      "engineering": {
-        "title": "الهندسة والتنفيذ",
-        "description": "أساسيات هندسة البرمجيات والأدوات العملية التي تدعم التطوير والاختبار والتعاون والنشر."
-      }
-    }
+    "primary": "التخصص الأساسي"
   },
+
   "testimonials": {
     "eyebrow": "آراء العملاء",
     "title": {
-      "before": "ماذا يقول العملاء بعد",
-      "highlight": "العمل معًا."
+      "before": "ماذا يقول",
+      "highlight": "عملائي."
     },
-    "description": "آراء من مشاريع Freelance كان فيها فهم المتطلبات والتواصل والتعديلات والالتزام بالتسليم جزءًا أساسيًا من تجربة العمل.",
-    "rating": "تقييم 5 من 5",
-    "verification": "التقييمات الأصلية متاحة بشكل مباشر على مستقل.",
+    "rating": "تقييم {{rating}} من 5",
     "actions": {
       "review": "عرض التقييم الأصلي",
       "reviewAria": "عرض تقييم العميل الأصلي لمشروع"
-    },
-    "reviews": {
-      "booking": {
-        "client": "عميل على مستقل",
-        "platform": "تقييم موثق على مستقل",
-        "project": "تطبيق إدارة حجوزات Angular"
-      },
-      "srs": {
-        "client": "عميل على مستقل",
-        "platform": "تقييم موثق على مستقل",
-        "project": "مشروع UI/UX وSRS"
-      }
     }
   },
+
+  "research": {
+    "eyebrow": "البحث العلمي في الماجستير",
+    "topicsLabel": "المجالات البحثية",
+    "actions": {
+      "explore": "استكشف رحلتي البحثية",
+      "journal": "اليوميات البحثية"
+    }
+  },
+
   "contact": {
-    "availability": "متاح لفرص Angular وFrontend",
+    "availability": "متاح لفرص العمل",
     "title": {
-      "before": "لديكم شيء يستحق البناء؟",
-      "highlight": "دعنا نتحدث."
+      "before": "لنعمل معًا على",
+      "highlight": "بناء شيء ذي قيمة."
     },
-    "description": "أنا متاح لفرص Angular وFrontend مع فرق تعمل على منتجات ويب مفيدة. إذا كانت خبرتي مناسبة لما تعملون عليه، فالبريد الإلكتروني هو أفضل نقطة للبدء.",
+    "description": "متاح لفرص العمل في تطوير تطبيقات Angular والواجهات الأمامية، والمشاريع المستقلة، والتعاون المهني.",
     "links": {
       "email": {
         "label": "راسلني عبر البريد",
         "ariaLabel": "إرسال بريد إلكتروني إلى محمود محمد"
       },
       "linkedin": {
-        "label": "LinkedIn",
         "value": "الملف المهني"
       },
       "github": {
-        "label": "GitHub",
         "value": "المشاريع والمستودعات"
       }
     }
   },
+
   "footer": {
-    "brand": {
-      "name": "محمود محمد",
-      "role": "مهندس برمجيات · مطور Angular Frontend",
-      "homeLabel": "محمود محمد — العودة إلى الرئيسية"
-    },
     "navigation": {
       "ariaLabel": "روابط التنقل في تذييل الموقع",
-      "home": "الرئيسية",
-      "about": "عني",
-      "experience": "الخبرات",
-      "projects": "المشاريع",
-      "skills": "المهارات",
-      "reviews": "التقييمات",
-      "contact": "تواصل"
+      "research": "البحث العلمي"
     },
     "social": {
       "ariaLabel": "روابط التواصل والحسابات",
-      "github": "GitHub",
-      "linkedin": "LinkedIn",
       "email": "مراسلة محمود محمد عبر البريد"
     },
-    "copyright": "جميع الحقوق محفوظة."
+    "copyright": "جميع الحقوق محفوظة.",
+    "builtWith": "طُوّر باستخدام Angular."
   },
+
   "scrollToTop": {
     "label": "العودة إلى الأعلى"
   }

@@ -1,0 +1,61 @@
+<section
+  id="research"
+  class="section research-section"
+  aria-labelledby="research-title"
+>
+  <div class="container">
+    <div class="research-panel">
+      <div class="research-content">
+        <div class="research-eyebrow">
+          <svg lucideGraduationCap [size]="24" aria-hidden="true"></svg>
+
+          {{ 'research.eyebrow' | translate }}
+        </div>
+
+        <h2 id="research-title" class="research-title">
+          {{ research.title[lang()] }}
+        </h2>
+
+        <p class="research-description">{{ research.description[lang()] }}</p>
+
+        <ul
+          class="research-topics"
+          [attr.aria-label]="'research.topicsLabel' | translate"
+        >
+          @for (topic of research.topics; track $index) {
+          <li class="research-topic">{{ topic[lang()] }}</li>
+          }
+        </ul>
+
+        <div class="research-actions">
+          <a
+            class="button research-primary"
+            [href]="research.website"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ 'research.actions.explore' | translate }}
+
+            <svg
+              lucideArrowUpRight
+              class="external-arrow"
+              [size]="18"
+              aria-hidden="true"
+            ></svg>
+          </a>
+
+          <a
+            class="button research-secondary"
+            [href]="research.journal"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg lucideBookOpen [size]="18" aria-hidden="true"></svg>
+
+            {{ 'research.actions.journal' | translate }}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

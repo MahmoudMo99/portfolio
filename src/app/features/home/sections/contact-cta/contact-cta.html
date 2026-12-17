@@ -1,0 +1,78 @@
+<section
+  id="contact"
+  class="section contact-section"
+  aria-labelledby="contact-title"
+>
+  <div class="container contact-layout">
+    <div class="contact-content">
+      <div class="contact-availability">
+        <span class="availability-dot" aria-hidden="true"></span>
+
+        {{ 'contact.availability' | translate }}
+      </div>
+
+      <h2 id="contact-title" class="contact-title">
+        {{ 'contact.title.before' | translate }}
+
+        <span> {{ 'contact.title.highlight' | translate }} </span>
+      </h2>
+
+      <p class="contact-description">{{ 'contact.description' | translate }}</p>
+    </div>
+
+    <div class="contact-actions">
+      <a
+        class="email-action"
+        [href]="'mailto:' + contact.email"
+        [attr.aria-label]="'contact.links.email.ariaLabel' | translate"
+      >
+        <div class="email-icon">
+          <svg lucideMail [size]="24" aria-hidden="true"></svg>
+        </div>
+
+        <div class="email-content">
+          <span class="email-label">
+            {{ 'contact.links.email.label' | translate }}
+          </span>
+
+          <strong class="email-address">
+            <bdi lang="en">{{ contact.email }}</bdi>
+          </strong>
+        </div>
+
+        <svg
+          lucideArrowUpRight
+          class="external-arrow"
+          [size]="20"
+          aria-hidden="true"
+        ></svg>
+      </a>
+
+      <div class="social-links">
+        @for (link of socialLinks; track link.id) {
+        <a
+          class="social-link"
+          [href]="link.href"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div class="social-content">
+            <strong lang="en">{{ link.label }}</strong>
+
+            <span>
+              {{ ('contact.links.' + link.id + '.value') | translate }}
+            </span>
+          </div>
+
+          <svg
+            lucideArrowUpRight
+            class="external-arrow"
+            [size]="19"
+            aria-hidden="true"
+          ></svg>
+        </a>
+        }
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,11 +1,75 @@
 <!doctype html>
-<html lang="en" dir="ltr" data-theme="light">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8" />
 
-    <title>
-      Mahmoud Mohamed | Software Engineer &amp; Angular Frontend Developer
-    </title>
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f8f5" />
+
+    <style>
+      html {
+        color-scheme: light;
+        --initial-bg: #f7f8f5;
+        --initial-text: #182c27;
+      }
+
+      html[data-theme="dark"] {
+        color-scheme: dark;
+        --initial-bg: #101b19;
+        --initial-text: #e9f1eb;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        html:not([data-theme]) {
+          color-scheme: dark;
+          --initial-bg: #101b19;
+          --initial-text: #e9f1eb;
+        }
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background-color: var(--color-bg, var(--initial-bg));
+        color: var(--color-text, var(--initial-text));
+      }
+    </style>
+
+    <script>
+      (() => {
+        let mode = "system";
+        let language = "en";
+
+        try {
+          mode = localStorage.getItem("portfolio-theme") || "system";
+
+          language =
+            localStorage.getItem("portfolio-language") === "ar" ? "ar" : "en";
+        } catch {}
+
+        const theme =
+          mode === "light" || mode === "dark"
+            ? mode
+            : window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+
+        const root = document.documentElement;
+
+        root.dataset.theme = theme;
+        root.style.colorScheme = theme;
+
+        root.lang = language;
+        root.dir = language === "ar" ? "rtl" : "ltr";
+
+        document
+          .querySelector('meta[name="theme-color"]')
+          ?.setAttribute("content", theme === "dark" ? "#101b19" : "#f7f8f5");
+      })();
+    </script>
+
+    <title>Mahmoud Mohamed | Software Engineer &amp; Angular Developer</title>
 
     <base href="/" />
 
@@ -13,12 +77,11 @@
 
     <meta
       name="description"
-      content="Portfolio of Mahmoud Mohamed, a Software Engineer and Angular Frontend Developer building maintainable web products, dashboards, RTL experiences, PWAs, and API-driven applications."
+      content="Mahmoud Mohamed is a Software Engineer and Angular Developer specializing in scalable frontend architecture, AI-powered applications, and accessible digital products."
     />
 
     <meta name="author" content="Mahmoud Mohamed" />
     <meta name="robots" content="index, follow" />
-    <meta name="color-scheme" content="light dark" />
 
     <link
       rel="canonical"
@@ -27,12 +90,12 @@
 
     <meta
       property="og:title"
-      content="Mahmoud Mohamed | Software Engineer &amp; Angular Frontend Developer"
+      content="Mahmoud Mohamed | Software Engineer &amp; Angular Developer"
     />
 
     <meta
       property="og:description"
-      content="Selected Angular projects across dashboards, Arabic RTL experiences, PWAs, real-time interaction, REST APIs, and AI-powered applications."
+      content="Explore my Angular projects, professional experience, AI integrations, and master's research journey."
     />
 
     <meta property="og:type" content="website" />
@@ -43,8 +106,8 @@
     />
 
     <meta property="og:site_name" content="Mahmoud Mohamed Portfolio" />
+
     <meta property="og:locale" content="en_US" />
-    <meta property="og:locale:alternate" content="ar_EG" />
 
     <meta
       property="og:image"
@@ -52,22 +115,24 @@
     />
 
     <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta
       property="og:image:alt"
-      content="Mahmoud Mohamed - Software Engineer and Angular Frontend Developer"
+      content="Mahmoud Mohamed - Software Engineer and Angular Developer"
     />
 
     <meta name="twitter:card" content="summary_large_image" />
 
     <meta
       name="twitter:title"
-      content="Mahmoud Mohamed | Software Engineer &amp; Angular Frontend Developer"
+      content="Mahmoud Mohamed | Software Engineer &amp; Angular Developer"
     />
 
     <meta
       name="twitter:description"
-      content="Selected Angular projects across dashboards, Arabic RTL experiences, PWAs, real-time interaction, REST APIs, and AI-powered applications."
+      content="Explore my Angular projects, professional experience, AI integrations, and master's research journey."
     />
 
     <meta
@@ -77,24 +142,27 @@
 
     <meta
       name="twitter:image:alt"
-      content="Mahmoud Mohamed - Software Engineer and Angular Frontend Developer"
+      content="Mahmoud Mohamed - Software Engineer and Angular Developer"
     />
-
-    <meta name="theme-color" content="#f7f7f5" />
 
     <link
       rel="icon"
       type="image/png"
-      sizes="32x32"
-      href="/images/favicon.png?v=3"
+      sizes="48x48"
+      href="/images/favicon.png"
     />
 
-    <link rel="shortcut icon" type="image/png" href="/images/favicon.png?v=3" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="any"
+      href="/images/favicon.svg"
+    />
 
     <link
       rel="apple-touch-icon"
       sizes="180x180"
-      href="/images/apple-touch-icon.png?v=3"
+      href="/images/apple-touch-icon.png"
     />
 
     <link
@@ -104,65 +172,27 @@
       fetchpriority="high"
     />
 
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
-    />
-
     <link rel="preconnect" href="https://fonts.googleapis.com" />
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-
-    <script>
-      (() => {
-        let theme = null;
-        let language = null;
-
-        try {
-          theme = localStorage.getItem("portfolio-theme");
-          language = localStorage.getItem("portfolio-language");
-        } catch {}
-
-        const resolvedTheme =
-          theme === "light" || theme === "dark"
-            ? theme
-            : window.matchMedia("(prefers-color-scheme: dark)").matches
-              ? "dark"
-              : "light";
-
-        const resolvedLanguage = language === "ar" ? "ar" : "en";
-        const root = document.documentElement;
-
-        root.dataset.theme = resolvedTheme;
-        root.style.colorScheme = resolvedTheme;
-        root.lang = resolvedLanguage;
-        root.dir = resolvedLanguage === "ar" ? "rtl" : "ltr";
-
-        document
-          .querySelector('meta[name="theme-color"]')
-          ?.setAttribute(
-            "content",
-            resolvedTheme === "dark" ? "#0c0d0f" : "#f7f7f5",
-          );
-      })();
-    </script>
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
+        "@id": "https://mahmoud-mohamed-portfolio.vercel.app/#person",
         "name": "Mahmoud Mohamed",
-        "jobTitle": "Software Engineer and Angular Frontend Developer",
+        "alternateName": "محمود محمد",
+        "jobTitle": "Software Engineer and Angular Developer",
         "url": "https://mahmoud-mohamed-portfolio.vercel.app/",
         "image": "https://mahmoud-mohamed-portfolio.vercel.app/images/mahmoud.jpg",
         "email": "mailto:mahmoud.mmi.dev@gmail.com",
+        "description": "Software Engineer specializing in Angular development, frontend architecture, AI integration, and Arabic AI research.",
         "sameAs": [
           "https://github.com/MahmoudMo99",
           "https://www.linkedin.com/in/mahmoud-mo-mahmoud"
@@ -173,6 +203,7 @@
           "Angular",
           "TypeScript",
           "JavaScript",
+          "Frontend Architecture",
           "RxJS",
           "Angular Signals",
           "Standalone Components",
@@ -180,14 +211,21 @@
           "REST API Integration",
           "Progressive Web Applications",
           "Responsive Web Design",
+          "Accessibility",
           "Arabic RTL Interfaces",
           "SCSS",
-          "HTML5 Canvas",
-          "MediaPipe",
           "Node.js",
           "Express.js",
-          "MongoDB"
-        ]
+          "MongoDB",
+          "AI Integration",
+          "Large Language Models",
+          "Google Gemini API",
+          "Computer Vision",
+          "MediaPipe",
+          "Arabic Natural Language Processing",
+          "Hallucination Detection"
+        ],
+        "knowsLanguage": ["ar", "en"]
       }
     </script>
   </head>

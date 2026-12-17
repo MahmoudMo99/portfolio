@@ -1,0 +1,247 @@
+:host {
+  display: block;
+}
+
+.research-section {
+  background: var(--color-bg);
+}
+
+.research-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: clamp(2rem, 5vw, 4.5rem);
+
+  border: 1px solid transparent;
+  border-radius: var(--radius-xl);
+  background: var(--brand-forest);
+  color: #fff;
+
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    inset-block-start: -180px;
+    inset-inline-end: -140px;
+
+    width: 420px;
+    height: 420px;
+
+    border: 1px solid rgb(255 255 255 / 10%);
+    border-radius: 50%;
+
+    box-shadow:
+      0 0 0 45px rgb(255 255 255 / 3%),
+      0 0 0 90px rgb(255 255 255 / 2%);
+
+    pointer-events: none;
+  }
+}
+
+.research-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
+
+  max-width: 850px;
+}
+
+.research-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+
+  color: var(--brand-gold);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  svg {
+    flex-shrink: 0;
+  }
+}
+
+.research-title {
+  color: #fff;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.research-description {
+  max-width: 720px;
+
+  color: #d6e5df;
+  font-size: var(--text-base);
+  line-height: 1.9;
+}
+
+.research-topics {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+
+  list-style: none;
+}
+
+.research-topic {
+  padding: var(--space-2) var(--space-3);
+
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: var(--radius-sm);
+  background: rgb(255 255 255 / 6%);
+
+  color: #e9f1eb;
+  font-size: var(--text-xs);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.research-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+
+  width: 100%;
+  margin-block-start: var(--space-2);
+  padding-block-start: var(--space-6);
+
+  border-block-start: 1px solid rgb(255 255 255 / 15%);
+
+  .button {
+    min-height: 48px;
+
+    svg {
+      flex-shrink: 0;
+      transition: transform var(--transition-fast);
+    }
+  }
+}
+
+.research-primary {
+  border: 1px solid #fff;
+  background: #fff;
+  color: var(--brand-forest);
+}
+
+.research-secondary {
+  border: 1px solid rgb(255 255 255 / 25%);
+  background: transparent;
+  color: #fff;
+}
+
+.research-actions .button:focus-visible {
+  outline: 2px solid var(--brand-gold);
+  outline-offset: 4px;
+}
+
+:host-context([data-theme="dark"]) {
+  .research-panel {
+    border-color: var(--color-border-strong);
+
+    background: color-mix(
+      in srgb,
+      var(--brand-forest) 70%,
+      var(--color-surface)
+    );
+  }
+}
+
+:host-context([dir="rtl"]) {
+  .research-eyebrow {
+    letter-spacing: normal;
+    text-transform: none;
+  }
+
+  .research-title {
+    letter-spacing: normal;
+    line-height: 1.5;
+  }
+
+  .research-description {
+    line-height: 2;
+  }
+
+  .external-arrow {
+    scale: -1 1;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .research-primary:hover {
+    border-color: #e9f1eb;
+    background: #e9f1eb;
+    color: var(--brand-forest);
+
+    svg {
+      transform: translate(2px, -2px);
+    }
+  }
+
+  .research-secondary:hover {
+    border-color: rgb(255 255 255 / 45%);
+    background: rgb(255 255 255 / 8%);
+    color: #fff;
+  }
+}
+
+@media (max-width: 600px) {
+  .research-panel {
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+  }
+
+  .research-content {
+    gap: var(--space-4);
+  }
+
+  .research-eyebrow {
+    font-size: var(--text-xs);
+  }
+
+  .research-title {
+    font-size: clamp(1.75rem, 7vw, 2.5rem);
+  }
+
+  .research-description {
+    font-size: var(--text-sm);
+  }
+
+  .research-topic {
+    padding: var(--space-1) var(--space-2);
+  }
+
+  .research-actions {
+    padding-block-start: var(--space-4);
+  }
+}
+
+@media (max-width: 480px) {
+  .research-actions {
+    flex-direction: column;
+    align-items: stretch;
+
+    .button {
+      width: 100%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .research-actions .button,
+  .research-actions svg {
+    transition: none;
+  }
+
+  .research-primary:hover svg {
+    transform: none;
+  }
+}

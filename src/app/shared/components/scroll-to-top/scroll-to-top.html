@@ -1,0 +1,11 @@
+<button
+  type="button"
+  class="scroll-to-top"
+  [class.is-visible]="isVisible()"
+  [attr.inert]="isVisible() ? null : ''"
+  [attr.aria-label]="'scrollToTop.label' | translate"
+  [attr.title]="'scrollToTop.label' | translate"
+  (click)="scrollToTop()"
+>
+  <svg lucideArrowUp [size]="21" aria-hidden="true"></svg>
+</button>

@@ -1,0 +1,68 @@
+<section id="about" class="section about-section" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-heading">
+      <span class="section-eyebrow"> {{ 'about.eyebrow' | translate }} </span>
+
+      <h2 id="about-title" class="section-title">
+        {{ 'about.title.before' | translate }}
+
+        <span> {{ 'about.title.highlight' | translate }} </span>
+      </h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-story">
+        <h3 class="story-title">{{ about.story.title[lang()] }}</h3>
+
+        <div class="story-copy">
+          @for (paragraph of about.story.paragraphs; track $index) {
+          <p>{{ paragraph[lang()] }}</p>
+          }
+        </div>
+
+        <ul
+          class="principles-list"
+          [attr.aria-label]="'about.focus.ariaLabel' | translate"
+        >
+          @for (principle of about.principles; track principle.id) {
+          <li class="principle-item">
+            <svg lucideCircleCheck [size]="19" aria-hidden="true"></svg>
+
+            <span>{{ principle.title[lang()] }}</span>
+          </li>
+          }
+        </ul>
+      </div>
+
+      <section class="education-card" aria-labelledby="education-title">
+        <div class="education-heading">
+          <div class="education-icon">
+            <svg lucideGraduationCap [size]="24" aria-hidden="true"></svg>
+          </div>
+
+          <h3 id="education-title">
+            {{ 'about.education.label' | translate }}
+          </h3>
+        </div>
+
+        <ul class="education-list">
+          @for (item of about.education; track item.id) {
+          <li class="education-item">
+            <span class="education-date">
+              <bdi>{{ item.date[lang()] }}</bdi>
+            </span>
+
+            <h4>{{ item.title[lang()] }}</h4>
+
+            <div class="education-details">
+              @for (detail of item.details; track $index) {
+              <span>{{ detail[lang()] }}</span>
+              }
+            </div>
+          </li>
+          }
+        </ul>
+      </section>
+    </div>
+  </div>
+</section>

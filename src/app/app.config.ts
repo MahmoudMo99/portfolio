@@ -1,8 +1,9 @@
-import { provideHttpClient, withXhr } from '@angular/common/http';
+import { provideHttpClient } from '@angular/common/http';
 import {
   ApplicationConfig,
   inject,
   provideAppInitializer,
+  provideBrowserGlobalErrorListeners,
 } from '@angular/core';
 import { provideRouter } from '@angular/router';
 import { provideTranslateService } from '@ngx-translate/core';
@@ -14,17 +15,19 @@ import { ThemeService } from './core/services/theme.service';
 
 export const appConfig: ApplicationConfig = {
   providers: [
-    provideHttpClient(withXhr()),
+    provideBrowserGlobalErrorListeners(),
+
+    provideHttpClient(),
+
     provideRouter(routes),
 
     provideTranslateService({
+      fallbackLang: 'en',
       loader: provideTranslateHttpLoader({
         prefix: '/i18n/',
         suffix: '.json',
         failOnError: true,
       }),
-      fallbackLang: 'en',
-      lang: 'en',
     }),
 
     provideAppInitializer(() => {

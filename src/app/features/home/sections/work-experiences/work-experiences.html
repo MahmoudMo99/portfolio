@@ -1,0 +1,88 @@
+<section
+  id="experience"
+  class="section experience-section"
+  aria-labelledby="experience-title"
+>
+  <div class="container">
+    <div class="experience-intro">
+      <span class="section-eyebrow">
+        {{ 'experience.eyebrow' | translate }}
+      </span>
+
+      <h2 id="experience-title" class="section-title">
+        {{ 'experience.title.before' | translate }}
+
+        <span> {{ 'experience.title.highlight' | translate }} </span>
+      </h2>
+    </div>
+
+    <ol class="experience-list">
+      @for (experience of experiences; track experience.id) {
+      <li class="experience-item" [class.is-current]="experience.current">
+        <span class="timeline-marker" aria-hidden="true"></span>
+
+        <article
+          class="experience-content"
+          [attr.aria-labelledby]="'experience-' + experience.id"
+        >
+          <div class="experience-heading">
+            <div class="experience-identity">
+              <div class="experience-title-row">
+                <h3 [id]="'experience-' + experience.id">
+                  {{ experience.title[lang()] }}
+                </h3>
+
+                @if (experience.current) {
+                <span class="current-status">
+                  <span class="current-dot" aria-hidden="true"></span>
+
+                  {{ 'experience.current' | translate }}
+                </span>
+                }
+              </div>
+
+              <p class="organization">{{ experience.organization[lang()] }}</p>
+            </div>
+
+            <div class="experience-meta">
+              <span class="experience-date">
+                <svg lucideCalendarDays [size]="15" aria-hidden="true"></svg>
+
+                <bdi>{{ experience.date[lang()] }}</bdi>
+              </span>
+
+              <span class="experience-type">
+                {{ experience.type[lang()] }}
+              </span>
+            </div>
+          </div>
+
+          <ul class="experience-descriptions">
+            @for ( description of experience.descriptions; track $index ) {
+            <li>{{ description[lang()] }}</li>
+            }
+          </ul>
+
+          @if (experience.reviewLink) {
+          <a
+            class="review-link"
+            [href]="experience.reviewLink"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ 'experience.actions.clientReview' | translate }}
+
+            <svg
+              lucideArrowUpRight
+              class="external-arrow"
+              [size]="16"
+              aria-hidden="true"
+            ></svg>
+          </a>
+          }
+        </article>
+      </li>
+      }
+    </ol>
+  </div>
+</section>

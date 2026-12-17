@@ -1,94 +1,90 @@
-import { isPlatformBrowser } from '@angular/common';
-import { computed, inject, Injectable, PLATFORM_ID, DOCUMENT } from '@angular/core';
+import { computed, DOCUMENT, inject, Injectable, signal } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 import { firstValueFrom } from 'rxjs';
 
-export type AppLanguage = 'en' | 'ar';
+import { Direction, Language } from '../models/language.model';
 
 @Injectable({
   providedIn: 'root',
 })
 export class LanguageService {
   private readonly document = inject(DOCUMENT);
-  private readonly platformId = inject(PLATFORM_ID);
   private readonly translate = inject(TranslateService);
 
   private readonly storageKey = 'portfolio-language';
 
-  readonly language = computed<AppLanguage>(() =>
-    this.translate.currentLang() === 'ar' ? 'ar' : 'en',
-  );
+  private readonly browserWindow = this.document.defaultView;
+
+  private readonly activeLanguage = signal<Language>(this.readPreference());
+
+  private readonly changing = signal(false);
+
+  readonly language = this.activeLanguage.asReadonly();
+
+  readonly isChanging = this.changing.asReadonly();
 
   readonly isArabic = computed(() => this.language() === 'ar');
 
-  readonly direction = computed<'ltr' | 'rtl'>(() =>
+  readonly direction = computed<Direction>(() =>
     this.isArabic() ? 'rtl' : 'ltr',
   );
 
   async initialize(): Promise<void> {
     this.translate.addLangs(['en', 'ar']);
 
-    const language = this.getInitialLanguage();
+    try {
+      await this.loadLanguage(this.language());
+    } catch {
+      await this.loadLanguage('en');
+    }
+  }
 
-    this.applyDocumentLanguage(language);
+  async setLanguage(language: Language): Promise<void> {
+    if (language === this.language() || this.isChanging()) {
+      return;
+    }
+
+    this.changing.set(true);
 
     try {
-      await firstValueFrom(this.translate.use(language));
-    } catch {
-      await this.useFallbackLanguage();
+      await this.loadLanguage(language);
+    } catch (error) {
+      console.error('Failed to load language:', error);
+    } finally {
+      this.changing.set(false);
     }
   }
 
   toggleLanguage(): void {
-    const language: AppLanguage = this.language() === 'en' ? 'ar' : 'en';
-
-    void this.setLanguage(language);
+    void this.setLanguage(this.isArabic() ? 'en' : 'ar');
   }
 
-  async setLanguage(language: AppLanguage): Promise<void> {
-    if (language === this.language()) {
-      return;
-    }
+  private async loadLanguage(language: Language): Promise<void> {
+    await firstValueFrom(this.translate.use(language));
 
-    try {
-      await firstValueFrom(this.translate.use(language));
+    this.activeLanguage.set(language);
 
-      this.applyDocumentLanguage(language);
-      this.persistLanguage(language);
-    } catch {
-      await this.useFallbackLanguage();
-    }
-  }
-
-  private getInitialLanguage(): AppLanguage {
-    if (!isPlatformBrowser(this.platformId)) {
-      return 'en';
-    }
-
-    const storedLanguage = localStorage.getItem(this.storageKey);
-
-    return storedLanguage === 'ar' ? 'ar' : 'en';
-  }
-
-  private persistLanguage(language: AppLanguage): void {
-    if (!isPlatformBrowser(this.platformId)) {
-      return;
-    }
-
-    localStorage.setItem(this.storageKey, language);
-  }
-
-  private applyDocumentLanguage(language: AppLanguage): void {
     const root = this.document.documentElement;
 
     root.lang = language;
     root.dir = language === 'ar' ? 'rtl' : 'ltr';
+
+    this.savePreference(language);
   }
 
-  private async useFallbackLanguage(): Promise<void> {
-    await firstValueFrom(this.translate.use('en'));
+  private readPreference(): Language {
+    try {
+      return this.browserWindow?.localStorage.getItem(this.storageKey) === 'ar'
+        ? 'ar'
+        : 'en';
+    } catch {
+      return 'en';
+    }
+  }
 
-    this.applyDocumentLanguage('en');
-    this.persistLanguage('en');
+  private savePreference(language: Language): void {
+    try {
+      this.browserWindow?.localStorage.setItem(this.storageKey, language);
+    } catch {}
   }
 }
