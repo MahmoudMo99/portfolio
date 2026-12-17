@@ -26,10 +26,12 @@
       "mobile": "العربية"
     },
     "theme": {
+      "label": "Appearance",
       "light": "Switch to light mode",
       "dark": "Switch to dark mode",
       "lightLabel": "Light mode",
-      "darkLabel": "Dark mode"
+      "darkLabel": "Dark mode",
+      "systemLabel": "System"
     },
     "cv": {
       "label": "Resume",
@@ -37,16 +39,16 @@
       "ariaLabel": "Download Mahmoud Mohamed CV"
     }
   },
+
   "hero": {
     "availability": "Open to Angular / Frontend opportunities",
     "title": {
-      "before": "I build Angular products",
-      "highlight": "that stay clear as they scale."
+      "before": "I build Angular applications",
+      "highlight": "designed to scale."
     },
     "description": {
-      "beforeName": "I'm",
-      "name": "Mahmoud Mohamed",
-      "afterName": ", a Software Engineer and Angular Frontend Developer focused on turning product requirements into maintainable interfaces, dashboards, RTL experiences, and API-driven applications."
+      "role": "Software Engineer & Angular Frontend Developer.",
+      "summary": "Focused on building maintainable, accessible, and scalable digital products through clean frontend architecture, thoughtful interfaces, and reliable implementation."
     },
     "actions": {
       "projects": "Explore My Work",
@@ -57,134 +59,46 @@
     },
     "card": {
       "imageAlt": "Mahmoud Mohamed",
-      "roleLabel": "Focused on",
-      "role": "Angular product engineering",
       "currentLabel": "Current role",
-      "currentValue": "External Instructor at ITI"
+      "currentValue": "External Instructor at ITI",
+      "researchLabel": "Academic journey",
+      "researchTitle": "Master's Research",
+      "researchAriaLabel": "Explore my master's research journey (opens in a new tab)"
     }
   },
+
   "about": {
-    "eyebrow": "About",
+    "eyebrow": "About Me",
     "title": {
-      "before": "Frontend is more than",
-      "highlight": "the interface."
-    },
-    "description": "I approach frontend development as part of the product and engineering system around it — balancing structure, usability, maintainability, and the requirements behind each feature.",
-    "story": {
-      "label": "How I think",
-      "title": "The best interface usually starts with understanding the problem behind it.",
-      "paragraph1": "I try to understand how a feature fits into the product before thinking about components or screens. That means looking at the workflow, the data, the user journey, and how different parts of the application depend on each other.",
-      "paragraph2": "From there, I focus on clear Angular structure, reusable implementation, predictable behavior, and interfaces that remain practical as requirements evolve."
+      "before": "The engineer",
+      "highlight": "behind the work."
     },
     "focus": {
-      "ariaLabel": "Engineering principles",
-      "structure": {
-        "title": "Structure before complexity",
-        "description": "Clear boundaries, reusable building blocks, and code that remains understandable as features grow."
-      },
-      "product": {
-        "title": "Product-aware frontend",
-        "description": "I think about the workflow and user goal behind the screen, not only the screen itself."
-      },
-      "experience": {
-        "title": "Built for real usage",
-        "description": "Responsive behavior, RTL support, API states, edge cases, and maintainability are part of the implementation from the beginning."
-      }
+      "ariaLabel": "Engineering principles"
     },
     "education": {
-      "label": "Education & Training",
-      "title": "Academic foundation, strengthened by practice.",
-      "description": "Computer science education combined with intensive full-stack training and continuous hands-on development.",
-      "items": {
-        "master": {
-          "date": "2025 — Present",
-          "title": "Master's in Computer Science",
-          "detail1": "Faculty of Computers and Information",
-          "detail2": "Assiut University"
-        },
-        "iti": {
-          "date": "12/2024 — 05/2025",
-          "title": "Intensive Training Program — MEARN Stack",
-          "detail1": "Full-Stack Web Development",
-          "detail2": "Information Technology Institute (ITI)"
-        },
-        "bachelor": {
-          "date": "2020 — 2024",
-          "title": "Bachelor's Degree in Computers & Information",
-          "detail1": "Computer Science Department",
-          "detail2": "South Valley University"
-        }
-      }
+      "label": "Education & Training"
     }
   },
+
   "experience": {
-    "eyebrow": "Experience",
+    "eyebrow": "Career",
     "title": {
-      "before": "Built through",
-      "highlight": "products, clients, and teaching."
+      "before": "Professional",
+      "highlight": "experience."
     },
-    "description": "A mix of product development, freelance delivery, technical instruction, and mentoring across real teams, clients, and learning environments.",
     "current": "Current",
     "actions": {
       "clientReview": "View Client Review"
-    },
-    "items": {
-      "iti": {
-        "title": "External Instructor",
-        "organization": "Information Technology Institute (ITI)",
-        "date": "07/2025 — Present",
-        "type": "Part-Time",
-        "description1": "Deliver hands-on web development training across the MEARN Stack, including Angular, React, Node.js, Express.js, MongoDB, HTML, CSS, and JavaScript.",
-        "description2": "Mentor trainees through projects, debugging, code reviews, and practical implementation of web application features."
-      },
-      "educationPlatform": {
-        "title": "Freelance Angular Developer",
-        "organization": "Confidential Client",
-        "date": "08/2026",
-        "type": "Online Examination Platform",
-        "description1": "Developed the complete Angular frontend for an Online Examination & Mock Exam Platform, covering admin dashboards, subject and exam management, and student examination workflows.",
-        "description2": "Implemented exam simulations and attempt management interfaces, reusable Angular components, Reactive Forms, routing, and REST API integration with a .NET backend."
-      },
-      "webflow": {
-        "title": "Freelance Webflow Developer",
-        "organization": "Mostaql",
-        "date": "12/2025 — 01/2026",
-        "type": "Website Enhancement",
-        "description1": "Redesigned and enhanced a Webflow website, improving UI/UX, mobile responsiveness, and on-page SEO across key pages.",
-        "description2": "Improved layout structure, spacing, typography, navigation, CTA behavior, and overall visual consistency."
-      },
-      "eyouth": {
-        "title": "Freelancing Coach — Software Development",
-        "organization": "EYouth",
-        "date": "10/2024 — 04/2025",
-        "type": "DEPI Initiative",
-        "description1": "Mentored participants in freelancing, portfolio building, client communication, project presentation, and preparation for freelance opportunities.",
-        "description2": "Provided practical mentoring and career guidance as part of the Digital Egypt Pioneers Initiative (DEPI)."
-      },
-      "booking": {
-        "title": "Freelance Angular Developer",
-        "organization": "Mostaql",
-        "date": "11/2024 — 01/2025",
-        "type": "Booking Web Application",
-        "description1": "Developed the frontend of a booking management application covering bookings, services, employees, and availability.",
-        "description2": "Built responsive Angular interfaces using reusable components, Reactive Forms, routing, guards, interceptors, and REST API integration."
-      },
-      "ux": {
-        "title": "Freelance UI/UX & SRS Consultant",
-        "organization": "Mostaql",
-        "date": "09/2024",
-        "type": "Documentation & UX Design",
-        "description1": "Created an SRS document and UX wireframes defining user flows, application screens, and core system requirements."
-      }
     }
   },
+
   "portfolio": {
     "eyebrow": "Selected Work",
     "title": {
       "before": "Work shaped by",
       "highlight": "real product constraints."
     },
-    "description": "A focused selection of products where architecture, usability, performance, RTL, real-time interaction, and API integration mattered beyond the interface itself.",
     "skillsLabel": "Technologies used",
     "actions": {
       "live": "View Live Project",
@@ -195,154 +109,71 @@
       "liveAria": "View live project",
       "repositoryAria": "View GitHub repository for",
       "videoAria": "Watch project video for"
-    },
-    "projects": {
-      "qurb": {
-        "title": "Qurb | قُرب",
-        "category": "Angular · PWA",
-        "description": "An Arabic-first Islamic PWA featuring Madinah Mushaf Quran reading with offline support, prayer times, azkar, hadith collections, daily Wird tracking, and personal favorites."
-      },
-      "air2app": {
-        "title": "Air2App",
-        "category": "Gesture-Powered Studio",
-        "description": "A gesture-powered creative studio with real-time hand tracking, shape recognition, interactive Canvas objects, physics, and a camera-free demo."
-      },
-      "retailOps": {
-        "title": "RetailOps Admin Dashboard",
-        "category": "Operations Dashboard",
-        "description": "An Angular operations dashboard with authentication, permission-based RBAC, data management workflows, analytics, localization, and responsive RTL support."
-      },
-      "touche": {
-        "title": "Touché de Gateau",
-        "category": "Arabic E-Commerce",
-        "description": "A responsive Arabic RTL e-commerce frontend covering product discovery, filtering, cart and checkout flows, feature-based architecture, and Signals-driven state."
-      },
-      "nova": {
-        "title": "Nova AI Learning Assistant",
-        "category": "AI · Full Stack",
-        "description": "A full-stack AI learning assistant with Gemini response streaming, multi-turn conversations, Markdown rendering, local chat history, and a responsive Angular interface."
-      },
-      "housing": {
-        "title": "University Campus Housing Management",
-        "category": "Full Stack",
-        "description": "A university housing management system covering student workflows, room selection, availability, violations, reporting, and administrative operations."
-      }
     }
   },
+
   "skills": {
     "eyebrow": "Technical Stack",
     "title": {
-      "before": "A focused stack for",
-      "highlight": "building real web products."
+      "before": "Skills &",
+      "highlight": "technologies."
     },
-    "description": "Angular is my primary frontend specialization, supported by TypeScript, reactive patterns, API integration, interactive browser technologies, backend fundamentals, and practical engineering tools.",
-    "primary": "Primary",
-    "focus": {
-      "label": "Primary specialization",
-      "value": "Angular Frontend Engineering"
-    },
-    "capabilities": {
-      "label": "What this stack supports",
-      "items": {
-        "angular": "Angular applications and product interfaces",
-        "systems": "Dashboards and business systems",
-        "rtl": "Arabic and RTL product experiences"
-      }
-    },
-    "categories": {
-      "angular": {
-        "title": "Angular Engineering",
-        "description": "The framework patterns and architecture I use to build maintainable Angular applications."
-      },
-      "frontend": {
-        "title": "Frontend Foundations",
-        "description": "Core browser technologies for responsive, accessible, and adaptable interfaces."
-      },
-      "interactive": {
-        "title": "UI, Data & Interaction",
-        "description": "Libraries and browser APIs used for interactive interfaces, visualization, localization, and richer product experiences."
-      },
-      "backend": {
-        "title": "Backend, APIs & Data",
-        "description": "Backend technologies, APIs, databases, and external services used across full-stack and integrated applications."
-      },
-      "engineering": {
-        "title": "Engineering & Delivery",
-        "description": "Software fundamentals and practical tools supporting development, testing, collaboration, and deployment."
-      }
-    }
+    "primary": "Primary specialization"
   },
+
   "testimonials": {
     "eyebrow": "Client Feedback",
     "title": {
-      "before": "What clients say after",
-      "highlight": "working together."
+      "before": "What clients",
+      "highlight": "say."
     },
-    "description": "Feedback from freelance projects where understanding the requirements, communication, iteration, and reliable delivery were part of the work.",
-    "rating": "5 out of 5 rating",
-    "verification": "Original reviews are publicly available on Mostaql.",
+    "rating": "{{rating}} out of 5 rating",
     "actions": {
       "review": "View Original Review",
       "reviewAria": "View original client review for"
-    },
-    "reviews": {
-      "booking": {
-        "client": "Mostaql Client",
-        "platform": "Verified review on Mostaql",
-        "project": "Angular Booking Web Application"
-      },
-      "srs": {
-        "client": "Mostaql Client",
-        "platform": "Verified review on Mostaql",
-        "project": "UI/UX & SRS Project"
-      }
     }
   },
+
+  "research": {
+    "eyebrow": "Master's Research",
+    "topicsLabel": "Research areas",
+    "actions": {
+      "explore": "Explore Research Journey",
+      "journal": "Research Journal"
+    }
+  },
+
   "contact": {
-    "availability": "Open to Angular / Frontend opportunities",
+    "availability": "Open to opportunities",
     "title": {
-      "before": "Have something worth building?",
-      "highlight": "Let’s talk."
+      "before": "Let's build something",
+      "highlight": "meaningful."
     },
-    "description": "I'm open to Angular and Frontend opportunities with teams building useful web products. If my experience fits what you're working on, email is the best place to start.",
+    "description": "Open to Angular and frontend opportunities, freelance projects, and professional collaborations.",
     "links": {
       "email": {
         "label": "Email me",
         "ariaLabel": "Send an email to Mahmoud Mohamed"
       },
       "linkedin": {
-        "label": "LinkedIn",
         "value": "Professional profile"
       },
       "github": {
-        "label": "GitHub",
         "value": "Projects and repositories"
       }
     }
   },
   "footer": {
-    "brand": {
-      "name": "Mahmoud Mohamed",
-      "role": "Software Engineer · Angular Frontend Developer",
-      "homeLabel": "Mahmoud Mohamed — Back to home"
-    },
     "navigation": {
       "ariaLabel": "Footer navigation",
-      "home": "Home",
-      "about": "About",
-      "experience": "Experience",
-      "projects": "Projects",
-      "skills": "Skills",
-      "reviews": "Reviews",
-      "contact": "Contact"
+      "research": "Research"
     },
     "social": {
       "ariaLabel": "Social and contact links",
-      "github": "GitHub",
-      "linkedin": "LinkedIn",
       "email": "Email Mahmoud Mohamed"
     },
-    "copyright": "All rights reserved."
+    "copyright": "All rights reserved.",
+    "builtWith": "Built with Angular."
   },
   "scrollToTop": {
     "label": "Back to top"

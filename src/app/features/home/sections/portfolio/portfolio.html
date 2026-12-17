@@ -1,0 +1,154 @@
+<section
+  id="portfolio"
+  class="section portfolio-section"
+  aria-labelledby="portfolio-title"
+>
+  <div class="container">
+    <div class="portfolio-heading">
+      <div class="heading-content">
+        <span class="section-eyebrow">
+          {{ 'portfolio.eyebrow' | translate }}
+        </span>
+
+        <h2 id="portfolio-title" class="section-title">
+          {{ 'portfolio.title.before' | translate }}
+
+          <span> {{ 'portfolio.title.highlight' | translate }} </span>
+        </h2>
+      </div>
+
+      <div class="heading-aside">
+        <a
+          class="github-link"
+          [href]="githubUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          [attr.aria-label]="'portfolio.actions.githubAria' | translate"
+        >
+          {{ 'portfolio.actions.github' | translate }}
+
+          <svg
+            lucideArrowUpRight
+            class="external-arrow"
+            [size]="17"
+            aria-hidden="true"
+          ></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+      @for (project of projects; track project.id; let index = $index) { @let
+      projectTitle = project.title[lang()];
+
+      <article
+        class="project-card"
+        [attr.aria-labelledby]="'project-' + project.id"
+      >
+        <div class="project-media">
+          <img
+            class="project-image"
+            [src]="project.image"
+            [alt]="projectTitle"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <div class="project-content">
+          <div class="project-meta">
+            <span class="project-category">
+              {{ project.category[lang()] }}
+            </span>
+
+            <span class="project-number" dir="ltr" aria-hidden="true">
+              {{ index + 1 < 10 ? '0' : '' }}{{ index + 1 }}
+            </span>
+          </div>
+
+          <h3 class="project-title" [id]="'project-' + project.id">
+            {{ projectTitle }}
+          </h3>
+
+          <p class="project-description">{{ project.description[lang()] }}</p>
+
+          <ul
+            class="project-skills"
+            [attr.aria-label]="'portfolio.skillsLabel' | translate"
+          >
+            @for (skill of project.skills; track skill) {
+            <li class="project-skill">
+              <bdi lang="en">{{ skill }}</bdi>
+            </li>
+            }
+          </ul>
+
+          <div class="project-actions">
+            @if (project.live) {
+            <a
+              class="button button-primary"
+              [href]="project.live"
+              target="_blank"
+              rel="noopener noreferrer"
+              [attr.aria-label]="
+                    ('portfolio.actions.liveAria' | translate) +
+                    ' ' + projectTitle
+                  "
+            >
+              {{ 'portfolio.actions.live' | translate }}
+
+              <svg
+                lucideArrowUpRight
+                class="external-arrow"
+                [size]="16"
+                aria-hidden="true"
+              ></svg>
+            </a>
+            } @if (project.github) {
+            <a
+              class="button button-secondary"
+              [href]="project.github"
+              target="_blank"
+              rel="noopener noreferrer"
+              [attr.aria-label]="
+                    ('portfolio.actions.repositoryAria' | translate) +
+                    ' ' + projectTitle
+                  "
+            >
+              {{ 'portfolio.actions.repository' | translate }}
+
+              <svg
+                lucideArrowUpRight
+                class="external-arrow"
+                [size]="16"
+                aria-hidden="true"
+              ></svg>
+            </a>
+            } @if (project.video) {
+            <a
+              class="button button-secondary"
+              [href]="project.video"
+              target="_blank"
+              rel="noopener noreferrer"
+              [attr.aria-label]="
+                    ('portfolio.actions.videoAria' | translate) +
+                    ' ' + projectTitle
+                  "
+            >
+              {{ 'portfolio.actions.video' | translate }}
+
+              <svg
+                lucideArrowUpRight
+                class="external-arrow"
+                [size]="16"
+                aria-hidden="true"
+              ></svg>
+            </a>
+            }
+          </div>
+        </div>
+      </article>
+      }
+    </div>
+  </div>
+</section>

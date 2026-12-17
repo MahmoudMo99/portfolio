@@ -1,0 +1,104 @@
+<section id="home" class="hero-section" aria-labelledby="hero-title">
+  <div class="container hero-layout">
+    <div class="hero-content">
+      <div class="hero-availability">
+        <span class="availability-dot" aria-hidden="true"></span>
+
+        {{ 'hero.availability' | translate }}
+      </div>
+
+      <h1 id="hero-title" class="hero-title" tabindex="-1">
+        {{ 'hero.title.before' | translate }}
+
+        <span> {{ 'hero.title.highlight' | translate }} </span>
+      </h1>
+
+      <p class="hero-description">
+        <strong> {{ 'hero.description.role' | translate }} </strong>
+
+        {{ 'hero.description.summary' | translate }}
+      </p>
+
+      <div class="hero-actions">
+        <a href="#portfolio" class="button button-primary">
+          {{ 'hero.actions.projects' | translate }}
+
+          <svg lucideArrowDown [size]="18" aria-hidden="true"></svg>
+        </a>
+
+        <a href="#contact" class="button button-secondary">
+          <svg lucideMail [size]="18" aria-hidden="true"></svg>
+
+          {{ 'hero.actions.contact' | translate }}
+        </a>
+      </div>
+
+      <div class="hero-stack">
+        <span class="stack-label"> {{ 'hero.stack.label' | translate }} </span>
+
+        <ul class="stack-list">
+          @for (tech of techs; track tech) {
+          <li class="stack-item">
+            <bdi lang="en">{{ tech }}</bdi>
+          </li>
+          }
+        </ul>
+      </div>
+    </div>
+
+    <figure class="hero-visual">
+      <div class="portrait-frame">
+        <img
+          class="portrait-image"
+          src="/images/mahmoud.jpg"
+          [alt]="'hero.card.imageAlt' | translate"
+          width="1452"
+          height="1092"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+
+      <figcaption class="portrait-caption">
+        <div class="portrait-detail">
+          <span class="detail-label">
+            {{ 'hero.card.currentLabel' | translate }}
+          </span>
+
+          <strong class="detail-value">
+            {{ 'hero.card.currentValue' | translate }}
+          </strong>
+        </div>
+
+        <a
+          class="research-link"
+          [href]="researchUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          [attr.aria-label]="'hero.card.researchAriaLabel' | translate"
+        >
+          <div class="research-icon">
+            <svg lucideGraduationCap [size]="22" aria-hidden="true"></svg>
+          </div>
+
+          <div class="research-info">
+            <span class="detail-label">
+              {{ 'hero.card.researchLabel' | translate }}
+            </span>
+
+            <strong class="detail-value">
+              {{ 'hero.card.researchTitle' | translate }}
+            </strong>
+          </div>
+
+          <svg
+            lucideArrowUpRight
+            class="research-arrow"
+            [size]="18"
+            aria-hidden="true"
+          ></svg>
+        </a>
+      </figcaption>
+    </figure>
+  </div>
+</section>
