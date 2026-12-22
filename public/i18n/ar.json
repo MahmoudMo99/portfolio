@@ -61,9 +61,7 @@
       "imageAlt": "محمود محمد",
       "currentLabel": "العمل الحالي",
       "currentValue": "مدرب خارجي بمعهد تكنولوجيا المعلومات ITI",
-      "researchLabel": "الرحلة الأكاديمية",
-      "researchTitle": "رحلتي البحثية في الماجستير",
-      "researchAriaLabel": "استكشف رحلتي البحثية في الماجستير (يفتح في علامة تبويب جديدة)"
+      "academicRole": "باحث ماجستير"
     }
   },
 
@@ -134,15 +132,6 @@
     }
   },
 
-  "research": {
-    "eyebrow": "البحث العلمي في الماجستير",
-    "topicsLabel": "المجالات البحثية",
-    "actions": {
-      "explore": "استكشف رحلتي البحثية",
-      "journal": "اليوميات البحثية"
-    }
-  },
-
   "contact": {
     "availability": "متاح لفرص العمل",
     "title": {
@@ -167,7 +156,8 @@
   "footer": {
     "navigation": {
       "ariaLabel": "روابط التنقل في تذييل الموقع",
-      "research": "البحث العلمي"
+      "research": "البحث العلمي",
+      "researchAriaLabel": "استكشف رحلتي البحثية (يفتح في علامة تبويب جديدة)"
     },
     "social": {
       "ariaLabel": "روابط التواصل والحسابات",

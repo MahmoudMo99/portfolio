@@ -70,34 +70,9 @@
           </strong>
         </div>
 
-        <a
-          class="research-link"
-          [href]="researchUrl"
-          target="_blank"
-          rel="noopener noreferrer"
-          [attr.aria-label]="'hero.card.researchAriaLabel' | translate"
-        >
-          <div class="research-icon">
-            <svg lucideGraduationCap [size]="22" aria-hidden="true"></svg>
-          </div>
-
-          <div class="research-info">
-            <span class="detail-label">
-              {{ 'hero.card.researchLabel' | translate }}
-            </span>
-
-            <strong class="detail-value">
-              {{ 'hero.card.researchTitle' | translate }}
-            </strong>
-          </div>
-
-          <svg
-            lucideArrowUpRight
-            class="research-arrow"
-            [size]="18"
-            aria-hidden="true"
-          ></svg>
-        </a>
+        <span class="academic-role">
+          {{ 'hero.card.academicRole' | translate }}
+        </span>
       </figcaption>
     </figure>
   </div>

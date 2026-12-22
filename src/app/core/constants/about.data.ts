@@ -12,8 +12,8 @@ export const ABOUT_DATA: AboutData = {
         ar: 'أنا مهندس برمجيات متخصص في تطوير تطبيقات Angular، ولدي اهتمام ببنية تطبيقات الواجهات الأمامية، وفهم المنتجات الرقمية، والذكاء الاصطناعي.',
       },
       {
-        en: "Alongside software development, I teach at the Information Technology Institute (ITI) and pursue my master's degree in Computer Science, combining engineering practice with academic research.",
-        ar: 'إلى جانب تطوير البرمجيات، أعمل مدربًا بمعهد تكنولوجيا المعلومات (ITI)، وأواصل دراسة الماجستير في علوم الحاسب، جامعًا بين الممارسة الهندسية والبحث الأكاديمي.',
+        en: "Alongside software development, I teach at the Information Technology Institute (ITI) and pursue my master's degree in Computer Science.",
+        ar: 'إلى جانب تطوير البرمجيات، أعمل مدربًا بمعهد تكنولوجيا المعلومات (ITI)، وأواصل دراسة الماجستير في علوم الحاسب.',
       },
     ],
   },

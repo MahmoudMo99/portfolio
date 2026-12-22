@@ -4,6 +4,7 @@ import { TranslatePipe } from '@ngx-translate/core';
 
 import { CONTACT_DATA } from '../../core/constants/contact.data';
 import { NAVIGATION } from '../../core/constants/navigation.data';
+import { RESEARCH_DATA } from '../../core/constants/research.data';
 
 @Component({
   selector: 'app-footer',
@@ -18,4 +19,6 @@ export class Footer {
   protected readonly contact = CONTACT_DATA;
 
   protected readonly navigation = NAVIGATION;
+
+  protected readonly researchUrl = RESEARCH_DATA.website;
 }

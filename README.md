@@ -20,7 +20,8 @@ A modern, bilingual developer portfolio built with Angular 22 and TypeScript, sh
 - Light, Dark, and System themes
 - Project showcase and professional experience timeline
 - Technical skills and AI integration
-- Client testimonials and academic research
+- Client testimonials
+- Education and academic backgroundh
 - SEO metadata, structured data, and social sharing
 
 ## Tech Stack

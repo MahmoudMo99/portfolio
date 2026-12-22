@@ -172,8 +172,8 @@ export const PROJECTS: readonly PortfolioProject[] = [
       ar: 'منصة أكاديمية · Angular',
     },
     description: {
-      en: 'A bilingual academic platform for documenting my master’s research through an interactive timeline, research journal, milestones, and structured research content. Built with feature-based architecture, lazy-loaded routes, RTL support, theme management, and SEO.',
-      ar: 'منصة أكاديمية ثنائية اللغة لتوثيق رحلتي البحثية في الماجستير، من خلال خط زمني تفاعلي ويوميات بحثية ومراحل الإنجاز. تعتمد على بنية برمجية منظمة وLazy Loading ودعم RTL وإدارة الثيمات وتحسين محركات البحث.',
+      en: 'A bilingual academic platform featuring an interactive timeline, research journal, and milestone tracking, built with feature-based architecture, lazy-loaded routes, theme management, RTL support, and SEO.',
+      ar: 'منصة أكاديمية ثنائية اللغة تضم خطًا زمنيًا تفاعليًا ويوميات بحثية ومتابعة مراحل الإنجاز، مع بنية برمجية منظمة ودعم Lazy Loading وإدارة الثيمات وRTL وتحسين محركات البحث.',
     },
     image: '/images/projects/research-journey.png',
     skills: [

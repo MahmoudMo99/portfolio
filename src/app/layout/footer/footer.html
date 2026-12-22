@@ -70,7 +70,14 @@
       [attr.aria-label]="'footer.navigation.ariaLabel' | translate"
     >
       @for (item of navigation; track item.id) { @if (item.id === 'contact') {
-      <a href="#research"> {{ 'footer.navigation.research' | translate }} </a>
+      <a
+        [href]="researchUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+        [attr.aria-label]="'footer.navigation.researchAriaLabel' | translate"
+      >
+        {{ 'footer.navigation.research' | translate }}
+      </a>
       }
 
       <a [href]="'#' + item.id"> {{ item.label | translate }} </a>

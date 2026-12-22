@@ -61,9 +61,7 @@
       "imageAlt": "Mahmoud Mohamed",
       "currentLabel": "Current role",
       "currentValue": "External Instructor at ITI",
-      "researchLabel": "Academic journey",
-      "researchTitle": "Master's Research",
-      "researchAriaLabel": "Explore my master's research journey (opens in a new tab)"
+      "academicRole": "Master's Researcher"
     }
   },
 
@@ -134,15 +132,6 @@
     }
   },
 
-  "research": {
-    "eyebrow": "Master's Research",
-    "topicsLabel": "Research areas",
-    "actions": {
-      "explore": "Explore Research Journey",
-      "journal": "Research Journal"
-    }
-  },
-
   "contact": {
     "availability": "Open to opportunities",
     "title": {
@@ -166,7 +155,8 @@
   "footer": {
     "navigation": {
       "ariaLabel": "Footer navigation",
-      "research": "Research"
+      "research": "Research",
+      "researchAriaLabel": "Explore my research journey (opens in a new tab)"
     },
     "social": {
       "ariaLabel": "Social and contact links",
